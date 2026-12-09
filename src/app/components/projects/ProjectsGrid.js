@@ -1,0 +1,108 @@
+"use client";
+
+import Image from "next/image";
+import Link from "next/link";
+
+export default function ProjectsGrid({ onOpenModal }) {
+  const projects = [
+    {
+      id: "urban-haven",
+      title: "Urban Haven Residence",
+      location: "White Field, Banglore",
+      img: "/images/figma/project/Urban Haven Residence.png",
+      alt: "Urban Haven Residence contemporary luxury interior by Hiliving Interiors in Whitefield Bangalore",
+    },
+    {
+      id: "serenity-villa",
+      title: "Serenity Villa",
+      location: "Sarjapur Road, Bangalore",
+      img: "/images/figma/project/Serenity Villa.png",
+      alt: "Serenity Villa modern luxury villa living room on Sarjapur Road Bangalore",
+    },
+    {
+      id: "maple-heights",
+      title: "Maple Heights Apartment",
+      location: "Indiranagar, Bangalore",
+      img: "/images/figma/project/Maple Heights Apartment.png",
+      alt: "Maple Heights Apartment elegant living and pooja interior in Indiranagar Bangalore",
+    },
+    {
+      id: "the-oak-residence",
+      title: "The Oak Residence",
+      location: "Jayanagar, Bangalore",
+      img: "/images/figma/project/The Oak Residence.png",
+      alt: "The Oak Residence warm wooden textures and spacious living room in Jayanagar Bangalore",
+    },
+  ];
+
+  return (
+    <section className="projects-grid-section" id="projects-grid">
+      <div className="projects-grid-container">
+        <div className="projects-cards-grid">
+          {projects.map((p, idx) => (
+            <Link
+              key={p.id}
+              href={`/projects/${p.id}`}
+              className="projects-card"
+              aria-label={`View ${p.title} project details`}
+              style={{ textDecoration: "none", color: "inherit", display: "flex", flexDirection: "column" }}
+            >
+              <div className="projects-card-img-wrap">
+                <Image
+                  src={p.img}
+                  alt={p.alt}
+                  fill
+                  sizes="(max-width: 1024px) 100vw, 640px"
+                  className="projects-card-img"
+                  style={{ objectFit: "cover" }}
+                  priority={idx < 2}
+                />
+              </div>
+
+              <div className="projects-card-banner">
+                <h2 className="projects-card-title">{p.title}</h2>
+                <div className="projects-card-meta-row">
+                  <div className="projects-card-location">
+                    <svg
+                      width="22"
+                      height="22"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#E3B45C"
+                      strokeWidth="2.2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                    <span>{p.location}</span>
+                  </div>
+
+                  <span className="projects-card-view-btn">
+                    <span>View Project</span>
+                    <svg
+                      width="18"
+                      height="18"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="#522504"
+                      strokeWidth="2.4"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      aria-hidden="true"
+                    >
+                      <line x1="5" y1="12" x2="19" y2="12" />
+                      <polyline points="12 5 19 12 12 19" />
+                    </svg>
+                  </span>
+                </div>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}

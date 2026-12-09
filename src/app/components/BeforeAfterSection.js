@@ -1,11 +1,8 @@
 "use client";
 
-import { useState } from "react";
-import Image from "next/image";
+import BeforeAfterSlider from "./common/BeforeAfterSlider";
 
 export default function BeforeAfterSection() {
-  const [viewState, setViewState] = useState("after"); // 'before' | 'after'
-
   return (
     <section className="figma-transformation-section" id="transformation">
       <div className="figma-transformation-inner">
@@ -21,50 +18,16 @@ export default function BeforeAfterSection() {
           </p>
         </div>
 
-        {/* Exact Figma Pill Toggle Switch (Rectangle 28: 296x61px) */}
-        <div
-          className={`figma-toggle-switch ${viewState === "after" ? "after-active" : ""}`}
-          onClick={() => setViewState(viewState === "before" ? "after" : "before")}
-          id="figma-toggle-switch"
-        >
-          <div className="figma-toggle-indicator"></div>
-          <button
-            type="button"
-            className="figma-toggle-btn btn-before"
-            onClick={(e) => {
-              e.stopPropagation();
-              setViewState("before");
-            }}
-          >
-            Before
-          </button>
-          <button
-            type="button"
-            className="figma-toggle-btn btn-after"
-            onClick={(e) => {
-              e.stopPropagation();
-              setViewState("after");
-            }}
-          >
-            After
-          </button>
-        </div>
-
-        {/* Display Frame [Figma Node 986:104 / 986:105, cornerRadius: 41] */}
-        <div className="figma-trans-display">
-          <Image
-            src={
-              viewState === "after"
-                ? "/images/figma/transformation-img.png"
-                : "/images/figma/transformation-before.jpg"
-            }
-            alt={viewState === "after" ? "After Handover" : "Before Raw Shell"}
-            fill
-            sizes="(max-width: 1280px) 100vw, 1255px"
-            priority
-            style={{ objectFit: "cover", transition: "all 0.4s ease" }}
-          />
-        </div>
+        {/* Common Slide Animated Transition Component */}
+        <BeforeAfterSlider
+          beforeImage="/images/figma/-FpmLvNHADXIVh5rUIo3xn8xc9E8GV9HMOdPKArdVWkgzD4LBVCk15pPQrMenQbccfVt8TMONcWyZiaGIlBNsMBJZKXGVFz3Z8OW_XbN7xt9Q_146S95c-ZNRHeTbbxHrnFnx8qDR78EU2WXjmDfu25tu_ci73qy-ywhYkvjNpPVnXpzujCmoFNecsEGZGRR.jpg"
+          afterImage="/images/figma/transformation-img.png"
+          beforeAlt="Before Raw Shell - Transforming Empty Spaces"
+          afterAlt="After Handover - Timeless Living Interior"
+          variant="homepage"
+          initialState="after"
+          priority
+        />
       </div>
     </section>
   );

@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
-export default function Footer({ onOpenModal }) {
+export default function Footer() {
   return (
     <footer className="figma-footer" id="footer">
       <div className="figma-footer-inner">
@@ -33,7 +34,7 @@ export default function Footer({ onOpenModal }) {
                   <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 8.76a1.64 1.64 0 1 0 0-3.28 1.64 1.64 0 0 0 0 3.28m1.4 9.74v-8.37H5.06v8.37h2.8z" />
                 </svg>
               </a>
-              <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" className="figma-social-icon" aria-label="YouTube">
+              <a href="https://www.youtube.com/@hilivinginteriors" target="_blank" rel="noopener noreferrer" className="figma-social-icon" aria-label="YouTube">
                 <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
                   <path d="M21.58 7.19a2.5 2.5 0 0 0-1.76-1.77C18.26 5 12 5 12 5s-6.26 0-7.82.42A2.5 2.5 0 0 0 2.42 7.19 26.07 26.07 0 0 0 2 12a26.07 26.07 0 0 0 .42 4.81 2.5 2.5 0 0 0 1.76 1.77C5.74 19 12 19 12 19s6.26 0 7.82-.42a2.5 2.5 0 0 0 1.76-1.77A26.07 26.07 0 0 0 22 12a26.07 26.07 0 0 0-.42-4.81zM9.75 15.02V8.98L15.5 12l-5.75 3.02z" />
                 </svg>
@@ -82,10 +83,10 @@ export default function Footer({ onOpenModal }) {
           <div className="figma-footer-col">
             <h4 className="figma-footer-heading">Services</h4>
             <ul className="figma-footer-list">
-              <li><a href="#solutions">Residential Design</a></li>
-              <li><a href="#solutions">End-to-end</a></li>
-              <li><a href="#process">Process</a></li>
-              <li><a href="#solutions">Guides</a></li>
+              <li><Link href="/services">Residential Design</Link></li>
+              <li><Link href="/services">End-to-end</Link></li>
+              <li><Link href="/#process">Process</Link></li>
+              <li><Link href="/services">Guides</Link></li>
             </ul>
           </div>
 
@@ -93,11 +94,11 @@ export default function Footer({ onOpenModal }) {
           <div className="figma-footer-col">
             <h4 className="figma-footer-heading">Quick Links</h4>
             <ul className="figma-footer-list">
-              <li><a href="#about">About</a></li>
-              <li><a href="#solutions">Services</a></li>
-              <li><a href="#projects">Projects</a></li>
-              <li><a href="#testimonials">Testimonials</a></li>
-              <li><a href="#footer">Contact</a></li>
+              <li><Link href="/about">About</Link></li>
+              <li><Link href="/services">Services</Link></li>
+              <li><Link href="/projects">Projects</Link></li>
+              <li><Link href="/testimonials">Testimonials</Link></li>
+              <li><Link href="/#footer">Contact</Link></li>
             </ul>
           </div>
 
@@ -128,14 +129,6 @@ export default function Footer({ onOpenModal }) {
               </svg>
               <span>hello@hilivinginteriors.in</span>
             </div>
-
-            <button
-              onClick={onOpenModal}
-              className="figma-footer-book-btn"
-              id="footer-book-btn"
-            >
-              <span>Book Consultation</span>
-            </button>
           </div>
         </div>
 

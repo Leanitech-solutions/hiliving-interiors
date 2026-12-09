@@ -7,25 +7,30 @@ import { usePathname } from "next/navigation";
 
 export default function Navbar({ onOpenModal }) {
   const pathname = usePathname();
+  const isHome = pathname === "/";
   const isAbout = pathname === "/about";
+  const isProjects = pathname === "/projects" || pathname.startsWith("/projects/");
+  const isServices = pathname === "/services" || pathname.startsWith("/services/");
+  const isTestimonials = pathname === "/testimonials" || pathname.startsWith("/testimonials/") || pathname === "/testimonial";
+  const isContact = pathname === "/contact";
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [mobileProjectsOpen, setMobileProjectsOpen] = useState(false);
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
   const dropdownRef = useRef(null);
 
-  const projectCreations = [
-    { title: "Living Room Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Kitchen Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Bedroom Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Tv Unit Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Dinning Room Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Pooja Unit Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Bathroom Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Vanity Unit Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Workspace Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Study Room Creations", href: isAbout ? "/#projects" : "#projects" },
-    { title: "False Ceiling", href: isAbout ? "/#projects" : "#projects" },
-    { title: "Wardrobe Creations", href: isAbout ? "/#projects" : "#projects" },
+  const serviceCreations = [
+    { title: "Living Room Creations", href: "/services/living-room" },
+    { title: "Kitchen Creations", href: "/services/kitchen" },
+    { title: "Bedroom Creations", href: "/services/bedroom" },
+    { title: "TV Unit Creations", href: "/services/tv-unit" },
+    { title: "Dining Room Creations", href: "/services/dining-room" },
+    { title: "Pooja Unit Creations", href: "/services/pooja-room" },
+    { title: "Bathroom Creations", href: "/services/bathroom" },
+    { title: "Vanity Unit Creations", href: "/services/vanity-unit" },
+    { title: "Workspace Creations", href: "/services/workspace" },
+    { title: "Study Room Creations", href: "/services/study-room" },
+    { title: "False Ceiling", href: "/services/false-ceiling" },
+    { title: "Wardrobe Creations", href: "/services/wardrobe" },
   ];
 
   // Lock scroll when mobile menu is open
@@ -68,7 +73,7 @@ export default function Navbar({ onOpenModal }) {
   const handleItemClick = (e, href) => {
     setDropdownOpen(false);
     setMobileMenuOpen(false);
-    if (!isAbout && href.startsWith("#")) {
+    if (isHome && href.startsWith("#")) {
       e.preventDefault();
       const target = document.querySelector(href);
       if (target) {
@@ -104,11 +109,6 @@ export default function Navbar({ onOpenModal }) {
                 About
               </Link>
             </li>
-            <li>
-              <Link href={isAbout ? "/#solutions" : "#solutions"}>
-                Services
-              </Link>
-            </li>
             <li
               className={`figma-nav-dropdown-item ${dropdownOpen ? "is-open" : ""}`}
               ref={dropdownRef}
@@ -116,8 +116,8 @@ export default function Navbar({ onOpenModal }) {
               onMouseLeave={() => setDropdownOpen(false)}
             >
               <Link
-                href={isAbout ? "/#projects" : "#projects"}
-                className="figma-nav-dropdown-trigger"
+                href="/services"
+                className={`figma-nav-dropdown-trigger ${isServices ? "figma-nav-link-active" : ""}`}
                 onClick={(e) => {
                   if (window.innerWidth <= 1024) {
                     e.preventDefault();
@@ -125,12 +125,12 @@ export default function Navbar({ onOpenModal }) {
                   }
                 }}
               >
-                Projects
+                Services
               </Link>
 
               <div className="figma-nav-dropdown-menu">
                 <ul className="figma-nav-dropdown-list">
-                  {projectCreations.map((item, idx) => (
+                  {serviceCreations.map((item, idx) => (
                     <li key={idx} className="figma-nav-dropdown-li">
                       <Link
                         href={item.href}
@@ -145,12 +145,26 @@ export default function Navbar({ onOpenModal }) {
               </div>
             </li>
             <li>
-              <Link href={isAbout ? "/#testimonials" : "#testimonials"}>
+              <Link
+                href="/projects"
+                className={isProjects ? "figma-nav-link-active" : ""}
+              >
+                Projects
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/testimonials"
+                className={isTestimonials ? "figma-nav-link-active" : ""}
+              >
                 Testimonials
               </Link>
             </li>
             <li>
-              <Link href={isAbout ? "/#footer" : "#footer"}>
+              <Link
+                href="/contact"
+                className={isContact ? "figma-nav-link-active" : ""}
+              >
                 Contact
               </Link>
             </li>
@@ -241,28 +255,16 @@ export default function Navbar({ onOpenModal }) {
                 About
               </Link>
             </li>
-            <li>
-              <Link
-                href={isAbout ? "/#solutions" : "#solutions"}
-                className="figma-mobile-link"
-                onClick={(e) => {
-                  setMobileMenuOpen(false);
-                  handleItemClick(e, isAbout ? "/#solutions" : "#solutions");
-                }}
-              >
-                Services
-              </Link>
-            </li>
             <li className="figma-mobile-has-sub">
               <button
                 type="button"
                 className="figma-mobile-link figma-mobile-accordion-toggle"
-                onClick={() => setMobileProjectsOpen((prev) => !prev)}
-                aria-expanded={mobileProjectsOpen}
+                onClick={() => setMobileServicesOpen((prev) => !prev)}
+                aria-expanded={mobileServicesOpen}
               >
-                <span>Projects</span>
+                <span>Services</span>
                 <svg
-                  className={`figma-mobile-chevron ${mobileProjectsOpen ? "is-open" : ""}`}
+                  className={`figma-mobile-chevron ${mobileServicesOpen ? "is-open" : ""}`}
                   width="18"
                   height="18"
                   viewBox="0 0 24 24"
@@ -276,9 +278,9 @@ export default function Navbar({ onOpenModal }) {
                 </svg>
               </button>
               <div
-                className={`figma-mobile-sublist ${mobileProjectsOpen ? "is-open" : ""}`}
+                className={`figma-mobile-sublist ${mobileServicesOpen ? "is-open" : ""}`}
               >
-                {projectCreations.map((item, idx) => (
+                {serviceCreations.map((item, idx) => (
                   <Link
                     key={idx}
                     href={item.href}
@@ -295,24 +297,27 @@ export default function Navbar({ onOpenModal }) {
             </li>
             <li>
               <Link
-                href={isAbout ? "/#testimonials" : "#testimonials"}
-                className="figma-mobile-link"
-                onClick={(e) => {
-                  setMobileMenuOpen(false);
-                  handleItemClick(e, isAbout ? "/#testimonials" : "#testimonials");
-                }}
+                href="/projects"
+                className={`figma-mobile-link ${isProjects ? "active" : ""}`}
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Projects
+              </Link>
+            </li>
+            <li>
+              <Link
+                href="/testimonials"
+                className={`figma-mobile-link ${isTestimonials ? "active" : ""}`}
+                onClick={() => setMobileMenuOpen(false)}
               >
                 Testimonials
               </Link>
             </li>
             <li>
               <Link
-                href={isAbout ? "/#footer" : "#footer"}
-                className="figma-mobile-link"
-                onClick={(e) => {
-                  setMobileMenuOpen(false);
-                  handleItemClick(e, isAbout ? "/#footer" : "#footer");
-                }}
+                href="/contact"
+                className={`figma-mobile-link ${isContact ? "active" : ""}`}
+                onClick={() => setMobileMenuOpen(false)}
               >
                 Contact
               </Link>

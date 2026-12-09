@@ -1,0 +1,803 @@
+export const servicesList = [
+  { slug: "living-room", name: "Living Room", title: "Living Room Creations" },
+  { slug: "kitchen", name: "Kitchen", title: "Kitchen Creations" },
+  { slug: "bedroom", name: "Bedroom", title: "Bedroom Creations" },
+  { slug: "tv-unit", name: "TV Unit", title: "TV Unit Creations" },
+  { slug: "dining-room", name: "Dining Room", title: "Dining Room Creations" },
+  { slug: "pooja-room", name: "Pooja Room", title: "Pooja Room Creations" },
+  { slug: "bathroom", name: "Bathroom", title: "Bathroom Creations" },
+  { slug: "vanity-unit", name: "Vanity Unit", title: "Vanity Unit Creations" },
+  { slug: "workspace", name: "Workspace", title: "Workspace Creations" },
+  { slug: "study-room", name: "Study Room", title: "Study Room Creations" },
+  { slug: "false-ceiling", name: "False Ceiling", title: "False Ceiling Creations" },
+  { slug: "wardrobe", name: "Wardrobe", title: "Wardrobe Creations" },
+];
+
+export const servicesData = {
+  "living-room": {
+    slug: "living-room",
+    name: "Living Room",
+    title: "Living Room Creations",
+    heroTitle: "Discover Our Living Room Creations",
+    heroTag: "Living Room",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Transform your living area into a warm, sophisticated gathering space with custom cabinetry, premium upholstery, ambient lighting, and bespoke statement walls tailored to your lifestyle.",
+    styles: [
+      {
+        id: "modern",
+        title: "Modern Living Room Interior",
+        quote: "Stylish contemporary space designed around comfort, functionality, and a clean modern aesthetic.",
+        images: [
+          "/images/services/Gemini_Generated_Image_l7x9hpl7x9hpl7x9.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_24_10 PM.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_25_49 PM.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist Living Room Interior",
+        quote: "Simple, uncluttered space where every element has a purpose and the overall look feels calm and balanced.",
+        images: [
+          "/images/services/ChatGPT Image Jun 30, 2026, 05_41_42 PM.png",
+        ],
+      },
+      {
+        id: "contemporary",
+        title: "Contemporary Living Room Interior",
+        quote: "Fresh and versatile living space combining current design trends with everyday comfort and functionality.",
+        images: [
+          "/images/services/Warm Scandinavian-Boho Living Room.png",
+          "/images/services/Create_your_own_boho_living_room.jpeg",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_24_10 PM.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_25_49 PM.png",
+        ],
+      },
+      {
+        id: "bohemian",
+        title: "Bohemian Living Room Interior",
+        quote: "A vibrant living space featuring earthy tones, layered textiles, natural materials, and artistic décor.",
+        images: [
+          "/images/services/pexels-artbovich-6444968.jpg",
+          "/images/services/pexels-artbovich-6636309.jpg",
+          "/images/services/pexels-artbovich-6758784.jpg",
+          "/images/services/pexels-artbovich-6933772.jpg",
+        ],
+      },
+      {
+        id: "scandinavian",
+        title: "Scandinavian Living Room Interior",
+        quote: "Bright and welcoming space inspired by simplicity, natural elements, soft tones, and functional design.",
+        images: [
+          "/images/services/pexels-artbovich-7167072.jpg",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "bedroom": {
+    slug: "bedroom",
+    name: "Bedroom",
+    title: "Bedroom Creations",
+    heroTitle: "Discover Our Bedroom Creations",
+    heroTag: "Bedroom",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Create a peaceful, restful sanctuary with tailored wardrobe systems, upholstered accent headboards, bedside niches, and tranquil layered illumination.",
+    styles: [
+      {
+        id: "bay-window",
+        title: "Bay Window Bedroom Interior",
+        quote: "Bedroom designed around the bay window, creating a bright, open space with a naturally relaxing atmosphere.",
+        images: [
+          "/images/services/Gemini_Generated_Image_m3lwzhm3lwzhm3lw.png",
+          "/images/services/ChatGPT Image Jul 25, 2026, 07_26_54 PM.png",
+          "/images/services/Warm Neutral Bedroom Retreat.png",
+          "/images/services/ChatGPT Image Jul 25, 2026, 07_27_48 PM.png",
+        ],
+      },
+      {
+        id: "aristo",
+        title: "Aristo Bedroom Interior",
+        quote: "Sophisticated bedroom design bringing together elegant details, comfortable furnishings, and a refined overall look.",
+        images: [
+          "/images/services/Gemini_Generated_Image_26sjpy26sjpy26sj.png",
+        ],
+      },
+      {
+        id: "laminate",
+        title: "Laminate Bedroom Interior",
+        quote: "Practical and stylish bedroom featuring durable laminate finishes, smart storage, and a clean modern appearance.",
+        images: [
+          "/images/services/Gemini_Generated_Image_4y31i14y31i14y31.png",
+          "/images/services/ChatGPT Image Jul 26, 2026, 07_06_08 PM.png",
+          "/images/services/ChatGPT Image Jul 26, 2026, 07_12_56 PM.png",
+          "/images/services/Gemini_Generated_Image_87gqvg87gqvg87gq.png",
+        ],
+      },
+      {
+        id: "kids",
+        title: "Kids Bedroom Interior",
+        quote: "A playful bedroom with colorful accents, fun décor, and child-friendly furniture.",
+        images: [
+          "/images/services/ChatGPT Image Jul 28, 2026, 01_02_12 PM.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 01_03_37 PM.png",
+          "/images/services/ChatGPT Image Jul 26, 2026, 07_06_08 PM.png",
+          "/images/services/ChatGPT Image Jul 26, 2026, 07_12_56 PM.png",
+        ],
+      },
+      {
+        id: "modern",
+        title: "Modern Bedroom Interior",
+        quote: "A stylish bedroom featuring clean lines, contemporary furniture, and a calming color palette.",
+        images: [
+          "/images/services/Navy and Walnut Modern Bedroom.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "tv-unit": {
+    slug: "tv-unit",
+    name: "TV Unit",
+    title: "TV Unit Creations",
+    heroTitle: "Discover Our TV Unit Creations",
+    heroTag: "TV Unit",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Sleek entertainment consoles and media feature walls designed with hidden wire management, integrated LED backlighting, and curated display shelving.",
+    styles: [
+      {
+        id: "modern",
+        title: "Modern TV Unit",
+        quote: "Clean and uncluttered TV setup focused on simplicity, functionality, and a neat overall look.",
+        images: [
+          "/images/services/ChatGPT Image Aug 26, 2026, 06_54_45 PM.png",
+          "/images/services/ChatGPT Image Aug 26, 2026, 06_55_03 PM.png",
+          "/images/services/ChatGPT Image Aug 26, 2026, 06_56_01 PM.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist TV Unit",
+        quote: "Space-saving design that keeps the television elevated while maintaining a clean and organized surrounding area.",
+        images: [
+          "/images/services/ChatGPT Image Aug 26, 2026, 06_57_03 PM.png",
+        ],
+      },
+      {
+        id: "wall-mounted",
+        title: "Wall-Mounted TV Unit",
+        quote: "Sleek wall-mounted design creating a lighter appearance and making the room feel more spacious.",
+        images: [
+          "/images/services/ChatGPT Image Aug 20, 2026, 11_18_18 PM.png",
+          "/images/services/ChatGPT Image Aug 20, 2026, 11_19_05 PM.png",
+          "/images/services/ChatGPT Image Aug 20, 2026, 11_19_50 PM.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 08_56_03 PM.png",
+        ],
+      },
+      {
+        id: "floating",
+        title: "Floating TV Unit",
+        quote: "Warm and versatile TV unit bringing natural character and practical storage into the living space.",
+        images: [
+          "/images/services/ChatGPT Image Aug 20, 2026, 11_23_00 PM.png",
+          "/images/services/ChatGPT Image Aug 28, 2026, 10_01_46 PM.png",
+          "/images/services/ChatGPT Image Aug 26, 2026, 06_54_45 PM.png",
+        ],
+      },
+      {
+        id: "wooden",
+        title: "Wooden TV Unit",
+        quote: "A warm and elegant TV unit featuring natural wood finishes and practical storage.",
+        images: [
+          "/images/services/ChatGPT Image Aug 26, 2026, 06_57_03 PM.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "dining-room": {
+    slug: "dining-room",
+    name: "Dining Room",
+    title: "Dining Room Creations",
+    heroTitle: "Discover Our Dining Room Creations",
+    heroTag: "Dining Room",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Gather in elevated comfort with bespoke dining tables, designer crockeries, ambient pendant fixtures, and harmonious bar counters.",
+    styles: [
+      {
+        id: "luxury",
+        title: "Luxury Dining Room Interior",
+        quote: "Elegant dining space designed for sophisticated meals, gatherings, and memorable occasions.",
+        images: [
+          "/images/services/Opulent Gold and Burgundy Dining Room.png",
+          "/images/services/ChatGPT Image Aug 26, 2026, 07_01_42 PM.png",
+          "/images/services/ChatGPT Image Aug 26, 2026, 07_11_08 PM.png",
+          "/images/services/Sunlit Garden Dining Nook.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist Dining Room Interior",
+        quote: "Simple dining space with purposeful furniture and a clean layout for a calm, uncluttered atmosphere.",
+        images: [
+          "/images/services/ChatGPT Image Jul 31, 2026, 02_56_43 PM.png",
+        ],
+      },
+      {
+        id: "open-concept",
+        title: "Open-Concept Dining Room Interior",
+        quote: "Connected dining space blending naturally with surrounding areas to create an open and social home.",
+        images: [
+          "/images/services/ChatGPT Image Jul 31, 2026, 02_57_32 PM.png",
+          "/images/services/ChatGPT Image Jul 31, 2026, 02_59_19 PM.png",
+          "/images/services/ChatGPT Image Jul 31, 2026, 03_00_06 PM.png",
+          "/images/services/ChatGPT Image Jul 31, 2026, 03_01_03 PM.png",
+        ],
+      },
+      {
+        id: "modern",
+        title: "Modern Dining Room Interior",
+        quote: "Stylish and functional dining space designed for comfortable everyday meals and contemporary living.",
+        images: [
+          "/images/services/ChatGPT Image Jul 31, 2026, 03_02_30 PM.png",
+          "/images/services/ChatGPT Image Jul 31, 2026, 03_03_54 PM.png",
+          "/images/services/Sunlit Garden Dining Nook.png",
+          "/images/services/Opulent Gold and Burgundy Dining Room.png",
+        ],
+      },
+      {
+        id: "cozy",
+        title: "Cozy Dining Room Interior",
+        quote: "An inviting dining space with warm lighting, comfortable seating, and homely décor.",
+        images: [
+          "/images/services/Sunlit Garden Dining Nook.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "pooja-room": {
+    slug: "pooja-room",
+    name: "Pooja Room",
+    title: "Pooja Room Creations",
+    heroTitle: "Discover Our Pooja Room Creations",
+    heroTag: "Pooja Room",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Sacred sanctuaries crafted with teak wood carvings, jaali CNC partition screens, brass accents, and serene diffused lighting for spiritual reflection.",
+    styles: [
+      {
+        id: "traditional-wooden",
+        title: "Traditional Wooden Pooja Unit",
+        quote: "Devotional space inspired by traditional design elements, creating a warm and spiritual atmosphere.",
+        images: [
+          "/images/services/Gemini_Generated_Image_7wzsef7wzsef7wzs.png",
+          "/images/services/Gemini_Generated_Image_87gqvg87gqvg87gq.png",
+          "/images/services/Gemini_Generated_Image_9iqdgl9iqdgl9iqd.png",
+          "/images/services/Gemini_Generated_Image_bzk3pdbzk3pdbzk3.png",
+        ],
+      },
+      {
+        id: "modern",
+        title: "Modern Pooja Unit",
+        quote: "Classic prayer space featuring the warmth of wood and traditional detailing for a timeless appearance.",
+        images: [
+          "/images/services/Gemini_Generated_Image_cyv83xcyv83xcyv8.png",
+        ],
+      },
+      {
+        id: "wall-mounted",
+        title: "Wall-Mounted Pooja Unit",
+        quote: "Compact prayer space mounted on the wall, ideal for homes with limited floor space.",
+        images: [
+          "/images/services/Gemini_Generated_Image_dntfondntfondntf.png",
+          "/images/services/Gemini_Generated_Image_eja9qoeja9qoeja9.png",
+          "/images/services/Gemini_Generated_Image_i2zj1di2zj1di2zj.png",
+        ],
+      },
+      {
+        id: "luxury",
+        title: "Luxury Pooja Unit",
+        quote: "Beautifully detailed prayer space creating an elegant and peaceful focal point within the home.",
+        images: [
+          "/images/services/Gemini_Generated_Image_ia5uktia5uktia5u.png",
+          "/images/services/Gemini_Generated_Image_imxvpuimxvpuimxv.png",
+          "/images/services/Gemini_Generated_Image_in45zoin45zoin45.png",
+        ],
+      },
+      {
+        id: "compact",
+        title: "Compact Pooja Unit",
+        quote: "Thoughtfully planned prayer area fitting comfortably into smaller spaces without compromising purpose or beauty.",
+        images: [
+          "/images/services/Gemini_Generated_Image_jhlyxrjhlyxrjhly.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "bathroom": {
+    slug: "bathroom",
+    name: "Bathroom",
+    title: "Bathroom Creations",
+    heroTitle: "Discover Our Bathroom Creations",
+    heroTag: "Bathroom",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Spa-inspired bathroom retreats equipped with anti-skid vitrified tiling, rain shower systems, floating vanities, and concealed cisterns.",
+    styles: [
+      {
+        id: "urban-modern",
+        title: "Urban Modern Bathroom Interior",
+        quote: "A sleek bathroom combining modern fixtures, minimalist finishes, and urban-inspired style.",
+        images: [
+          "/images/services/Warm Modern Spa Bathroom with Freestanding Tub.png",
+          "/images/services/Elegant Pink Tub Bathroom.png",
+          "/images/services/pexels-rsantos1232-4931412.jpg",
+          "/images/services/pexels-albeg-24461264.jpg",
+        ],
+      },
+      {
+        id: "classic-luxury",
+        title: "Classic Luxury Bathroom Interior",
+        quote: "A sophisticated bathroom featuring premium finishes, elegant marble surfaces, and timeless luxury fixtures.",
+        images: [
+          "/images/services/Warm Modern Spa Bathroom with Freestanding Tub.png",
+        ],
+      },
+      {
+        id: "traditional-heritage",
+        title: "Traditional Heritage Bathroom Interior",
+        quote: "A charming bathroom with traditional patterns, rich textures, and warm accents.",
+        images: [
+          "/images/services/pexels-ansar-muhammad-380085065-27604122.jpg",
+          "/images/services/pexels-furkan-tumer-1560109-14598479.jpg",
+          "/images/services/pexels-hiba-q-omar-106562569-14614669.jpg",
+          "/images/services/pexels-hongyue-stone-jon-lee-504232700-16113325.jpg",
+        ],
+      },
+      {
+        id: "spa-inspired",
+        title: "Spa-Inspired Bathroom Interior",
+        quote: "Calming bathroom designed to bring a relaxing, spa-like experience into everyday routines.",
+        images: [
+          "/images/services/Elegant Pink Tub Bathroom.png",
+          "/images/services/pexels-houzlook-3423817.jpg",
+          "/images/services/pexels-houzlook-7340583.jpg",
+          "/images/services/pexels-huy-quang-nguy-n-18652822-6670652.jpg",
+        ],
+      },
+      {
+        id: "compact",
+        title: "Compact Bathroom Interior",
+        quote: "Smartly planned bathroom making the most of limited space while maintaining function and comfort.",
+        images: [
+          "/images/services/pexels-pu-ca-adryan-163345030-28104067.jpg",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "vanity-unit": {
+    slug: "vanity-unit",
+    name: "Vanity Unit",
+    title: "Vanity Unit Creations",
+    heroTitle: "Discover Our Vanity Unit Creations",
+    heroTag: "Vanity Unit",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Ergonomic vanity stations featuring backlit defogger mirrors, seamless quartz countertops, soft-close drawers, and high-end sanitary fittings.",
+    styles: [
+      {
+        id: "luxury",
+        title: "Luxury Vanity Unit",
+        quote: "Elegant vanity setup combining sophisticated styling with convenient storage and everyday functionality.",
+        images: [
+          "/images/services/Gemini_Generated_Image_dntfondntfondntf.png",
+          "/images/services/Gemini_Generated_Image_aa3pilaa3pilaa3p.png",
+          "/images/services/Gemini_Generated_Image_69dotr69dotr69do.png",
+          "/images/services/Gemini_Generated_Image_bzk3pdbzk3pdbzk3.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist Vanity Unit",
+        quote: "Clean and compact vanity design keeping essentials organized with a simple, uncluttered appearance.",
+        images: [
+          "/images/services/Gemini_Generated_Image_bzk3pdbzk3pdbzk3.png",
+        ],
+      },
+      {
+        id: "wooden",
+        title: "Wooden Vanity Unit",
+        quote: "Warm vanity design using the natural character of wood to create an inviting and functional space.",
+        images: [
+          "/images/services/Warm Walnut Wardrobe Interior.png",
+          "/images/services/Gemini_Generated_Image_cyv83xcyv83xcyv8.png",
+          "/images/services/Gemini_Generated_Image_eja9qoeja9qoeja9.png",
+          "/images/services/Gemini_Generated_Image_i2zj1di2zj1di2zj.png",
+        ],
+      },
+      {
+        id: "floating",
+        title: "Floating Vanity Unit",
+        quote: "Wall-mounted vanity creating a spacious appearance while providing practical storage and easy maintenance.",
+        images: [
+          "/images/services/Gemini_Generated_Image_5lqfpv5lqfpv5lqf.png",
+          "/images/services/Gemini_Generated_Image_n4c1b7n4c1b7n4c1.png",
+          "/images/services/Gemini_Generated_Image_jhlyxrjhlyxrjhly.png",
+          "/images/services/Gemini_Generated_Image_jnfusvjnfusvjnfu.png",
+        ],
+      },
+      {
+        id: "modern",
+        title: "Modern Vanity Unit",
+        quote: "Contemporary vanity solution keeping everyday essentials organized while enhancing the bathroom.",
+        images: [
+          "/images/services/Gemini_Generated_Image_lf1cnclf1cnclf1c.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "wardrobe": {
+    slug: "wardrobe",
+    name: "Wardrobe",
+    title: "Wardrobe Creations",
+    heroTitle: "Discover Our Wardrobe Creations",
+    heroTag: "Wardrobe",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Custom wardrobe designs with aluminum glass shutters, built-in sensor lighting, velvet accessory organizers, and soft-closing mechanisms.",
+    styles: [
+      {
+        id: "glass",
+        title: "Glass Wardrobe",
+        quote: "Stylish storage solution combining organized interiors with elegant tinted glass doors.",
+        images: [
+          "/images/services/sliding-door-wardrobe-design-hinged-wardrobe-doors.avif",
+          "/images/services/hinged-wardrobe-open-storage_jpg.webp",
+          "/images/services/lxr-hinged-wardrobe316vj9v.jpg",
+          "/images/services/Warm Walnut Wardrobe Interior.png",
+        ],
+      },
+      {
+        id: "walk-in",
+        title: "Walk-In Wardrobe",
+        quote: "Spacious dressing area providing dedicated storage, easy access, and a luxurious everyday routine.",
+        images: [
+          "/images/services/Gemini_Generated_Image_ia5uktia5uktia5u.png",
+        ],
+      },
+      {
+        id: "hinged",
+        title: "Hinged Wardrobe",
+        quote: "A classic wardrobe with swing-open doors, spacious storage, and timeless style.",
+        images: [
+          "/images/services/hinged-wardrobe-open-storage_jpg.webp",
+          "/images/services/lxr-hinged-wardrobe316vj9v.jpg",
+          "/images/services/Warm Walnut Wardrobe Interior.png",
+          "/images/services/sliding-door-wardrobe-design-hinged-wardrobe-doors.avif",
+        ],
+      },
+      {
+        id: "sliding",
+        title: "Sliding Wardrobe",
+        quote: "Space-efficient wardrobe with sliding doors, ideal for bedrooms where floor area is premium.",
+        images: [
+          "/images/services/sliding-door-wardrobe-design-hinged-wardrobe-doors.avif",
+        ],
+      },
+      {
+        id: "wooden",
+        title: "Wooden Wardrobe",
+        quote: "A timeless wardrobe featuring rich wood textures, elegant finishes, and ample storage.",
+        images: [
+          "/images/services/Warm Walnut Wardrobe Interior.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "workspace": {
+    slug: "workspace",
+    name: "Workspace",
+    title: "Workspace Creations",
+    heroTitle: "Discover Our Workspace Creations",
+    heroTag: "Workspace",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "High-productivity home office solutions with acoustic paneling, cable ducting, height-adjustable desks, and ergonomic storage.",
+    styles: [
+      {
+        id: "luxury",
+        title: "Luxury Workspace",
+        quote: "Sophisticated workspace designed for focus, comfort, functionality, and executive elegance.",
+        images: [
+          "/images/services/1-4-scaled.jpg",
+          "/images/services/Gemini_Generated_Image_in45zoin45zoin45.png",
+          "/images/services/Gemini_Generated_Image_oxakp7oxakp7oxak.png",
+          "/images/services/Gemini_Generated_Image_jnfusvjnfusvjnfu.png",
+        ],
+      },
+      {
+        id: "compact",
+        title: "Compact Workspace",
+        quote: "Smart workspace solution providing everything needed while maintaining a tidy, efficient footprint.",
+        images: [
+          "/images/services/Gemini_Generated_Image_in45zoin45zoin45.png",
+        ],
+      },
+      {
+        id: "contemporary",
+        title: "Contemporary Workspace",
+        quote: "Modern work environment balancing productivity, comfort, and contemporary aesthetics.",
+        images: [
+          "/images/services/Gemini_Generated_Image_oxakp7oxakp7oxak.png",
+          "/images/services/1-4-scaled.jpg",
+          "/images/services/Gemini_Generated_Image_jnfusvjnfusvjnfu.png",
+          "/images/services/Gemini_Generated_Image_7b44v07b44v07b44.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist Workspace",
+        quote: "Simple and organized workspace designed to reduce distractions and support daily focus.",
+        images: [
+          "/images/services/Gemini_Generated_Image_jnfusvjnfusvjnfu.png",
+          "/images/services/Gemini_Generated_Image_7b44v07b44v07b44.png",
+          "/images/services/1-4-scaled.jpg",
+          "/images/services/Gemini_Generated_Image_oxakp7oxakp7oxak.png",
+        ],
+      },
+      {
+        id: "modern",
+        title: "Modern Workspace",
+        quote: "Practical and stylish workspace designed around productivity, organization, and daily comfort.",
+        images: [
+          "/images/services/Gemini_Generated_Image_7b44v07b44v07b44.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "study-room": {
+    slug: "study-room",
+    name: "Study Room",
+    title: "Study Room Creations",
+    heroTitle: "Discover Our Study Room Creations",
+    heroTag: "Study Room",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Quiet, inspiring study zones featuring book ledges, magnetic whiteboards, task lighting, and quiet zone ergonomics for deep work.",
+    styles: [
+      {
+        id: "luxury",
+        title: "Luxury Study Room Interior",
+        quote: "Refined study space creating an inspiring environment for reading, learning, and focused work.",
+        images: [
+          "/images/services/Gemini_Generated_Image_pqvektpqvektpqve.png",
+          "/images/services/Gemini_Generated_Image_qshx6aqshx6aqshx.png",
+          "/images/services/Gemini_Generated_Image_rswlvarswlvarswl.png",
+          "/images/services/Gemini_Generated_Image_sd231msd231msd23.png",
+        ],
+      },
+      {
+        id: "contemporary",
+        title: "Contemporary Study Room Interior",
+        quote: "Smart study space balancing modern design with practical storage and comfortable daily use.",
+        images: [
+          "/images/services/Gemini_Generated_Image_ukdldsukdldsukdl.png",
+        ],
+      },
+      {
+        id: "compact",
+        title: "Compact Study Room Interior",
+        quote: "Thoughtfully planned study area making efficient use of available space without sacrificing comfort.",
+        images: [
+          "/images/services/Gemini_Generated_Image_x243wvx243wvx243.png",
+          "/images/services/Gemini_Generated_Image_x4hg65x4hg65x4hg.png",
+          "/images/services/Gemini_Generated_Image_pqvektpqvektpqve.png",
+          "/images/services/Gemini_Generated_Image_qshx6aqshx6aqshx.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist Study Room Interior",
+        quote: "Clean and distraction-free study space designed to encourage deep focus and productivity.",
+        images: [
+          "/images/services/Gemini_Generated_Image_rswlvarswlvarswl.png",
+        ],
+      },
+      {
+        id: "modern",
+        title: "Modern Study Room Interior",
+        quote: "Functional study space featuring contemporary styling, integrated storage, and comfortable task lighting.",
+        images: [
+          "/images/services/Gemini_Generated_Image_sd231msd231msd23.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "false-ceiling": {
+    slug: "false-ceiling",
+    name: "False Ceiling",
+    title: "False Ceiling Creations",
+    heroTitle: "Discover Our False Ceiling Creations",
+    heroTag: "False Ceiling",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Architectural ceiling designs featuring cove indirect warm lighting, gypsum patterns, natural wooden rafters, and magnetic track systems.",
+    styles: [
+      {
+        id: "modern",
+        title: "Modern False Ceiling",
+        quote: "Contemporary ceiling design adding visual character, ambient illumination, and depth to your living spaces.",
+        images: [
+          "/images/services/Gemini_Generated_Image_w5v264w5v264w5v2.png",
+        ],
+      },
+      {
+        id: "minimalist",
+        title: "Minimalist False Ceiling",
+        quote: "Simple ceiling design adding subtle depth and elegance through understated recessed profile lighting.",
+        images: [
+          "/images/services/Cove-lit ceiling.jpg",
+        ],
+      },
+      {
+        id: "cove",
+        title: "Cove False Ceiling",
+        quote: "Layered ceiling design creating a soft, elegant effect with hidden indirect cove lighting.",
+        images: [
+          "/images/services/Gemini_Generated_Image_imxvpuimxvpuimxv.png",
+          "/images/services/Cove-lit ceiling.jpg",
+          "/images/services/Gemini_Generated_Image_w5v264w5v264w5v2.png",
+          "/images/services/Exposed-Wooden-False-Ceiling-Beams.webp",
+        ],
+      },
+      {
+        id: "wooden",
+        title: "Wooden False Ceiling",
+        quote: "Warm ceiling design bringing natural texture and craftsmanship into the space with rich timber rafters.",
+        images: [
+          "/images/services/Exposed-Wooden-False-Ceiling-Beams.webp",
+          "/images/services/12.-Wooden-Slats-cover_900_584.webp",
+          "/images/services/Gemini_Generated_Image_w5v264w5v264w5v2.png",
+          "/images/services/Cove-lit ceiling.jpg",
+        ],
+      },
+      {
+        id: "gypsum",
+        title: "Gypsum False Ceiling",
+        quote: "Versatile ceiling solution allowing clean geometric designs, recessed spotlights, and flawless finishes.",
+        images: [
+          "/images/services/Gemini_Generated_Image_pde9zxpde9zxpde9.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+  "kitchen": {
+    slug: "kitchen",
+    name: "Kitchen",
+    title: "Kitchen Creations",
+    heroTitle: "Discover Our Kitchen Creations",
+    heroTag: "Kitchen",
+    heroBg: "/images/services/Gemini_Generated_Image_9ntidm9ntidm9nti.png",
+    description: "Ergonomic modular kitchens engineered with marine-grade carcasses, smooth BLUM hardware, quartz countertops, and smart modular pull-outs for effortless culinary living.",
+    styles: [
+      {
+        id: "l-shaped",
+        title: "L-Shaped Kitchen Interior",
+        quote: "Practical layout offering efficient movement, ample storage, and a comfortable cooking experience.",
+        images: [
+          "/images/services/L-shaped-kitchen.jpeg",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_37_31 PM.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_40_09 PM.png",
+        ],
+      },
+      {
+        id: "u-shaped",
+        title: "U-Shaped Kitchen Interior",
+        quote: "Well-organized layout maximizing workspace and storage while keeping everything within easy reach.",
+        images: [
+          "/images/services/kitchen-in-u-shape.jpg.jpeg",
+        ],
+      },
+      {
+        id: "island",
+        title: "Island Kitchen Interior",
+        quote: "Functional kitchen design featuring a central island for preparation, storage, and everyday interaction.",
+        images: [
+          "/images/services/island.jpg",
+          "/images/services/ChatGPT Image Jul 25, 2026, 07_07_56 PM.png",
+          "/images/services/ChatGPT Image Jul 25, 2026, 07_23_14 PM.png",
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_37_31 PM.png",
+        ],
+      },
+      {
+        id: "straight",
+        title: "Straight Kitchen Interior",
+        quote: "Streamlined layout making smart use of space while keeping the design simple and functional.",
+        images: [
+          "/images/services/21-Oct-24-straight-modular-kitchen-FI-1.jpg",
+        ],
+      },
+      {
+        id: "parallel",
+        title: "Parallel Kitchen Interior",
+        quote: "Practical layout with two parallel counters providing generous workspace and efficient movement.",
+        images: [
+          "/images/services/ChatGPT Image Jul 28, 2026, 12_37_31 PM.png",
+        ],
+      },
+    ],
+    cta: {
+      title: "Ready To Design Your Dream Space",
+      subtitle: "Let’s create a space that reflects your style and personality.",
+      bgImage: "/images/services/ChatGPT Image Jul 13, 2026, 02_32_35 PM.png",
+      buttonText: "Book Free Consultation",
+    },
+  },
+
+};

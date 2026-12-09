@@ -1,4 +1,6 @@
 import "./globals.css";
+import NavigationLoader from "./components/NavigationLoader";
+import ScrollToTopButton from "./components/ScrollToTopButton";
 
 export const metadata = {
   title: "HiLiving Interiors | Luxury Home Interiors & Custom Creations in Bangalore",
@@ -14,6 +16,11 @@ export const metadata = {
     "JP Nagar Interior Designers",
     "Lavelle Road Interior Design",
   ],
+  icons: {
+    icon: "/images/figma/navbar-logo.png",
+    shortcut: "/images/figma/navbar-logo.png",
+    apple: "/images/figma/navbar-logo.png",
+  },
   openGraph: {
     title: "HiLiving Interiors | Crafted for Life",
     description:
@@ -38,7 +45,11 @@ export default function RootLayout({ children }) {
           rel="stylesheet"
         />
       </head>
-      <body>{children}</body>
+      <body>
+        <NavigationLoader />
+        {children}
+        <ScrollToTopButton />
+      </body>
     </html>
   );
 }

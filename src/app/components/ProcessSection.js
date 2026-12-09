@@ -1,10 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import Image from "next/image";
 
 export default function ProcessSection() {
   const [activeStep, setActiveStep] = useState(0);
+  const [isPaused, setIsPaused] = useState(false);
+  const touchStartXRef = useRef(null);
 
   const steps = [
     {
@@ -45,6 +47,28 @@ export default function ProcessSection() {
     },
   ];
 
+  const totalSteps = steps.length;
+
+  useEffect(() => {
+    if (isPaused) return;
+    const timer = setInterval(() => {
+      setActiveStep((prev) => (prev < totalSteps - 1 ? prev + 1 : 0));
+    }, 5000);
+    return () => clearInterval(timer);
+  }, [activeStep, isPaused, totalSteps]);
+
+  const handlePointerEnter = (e) => {
+    if (e.pointerType === "mouse") {
+      setIsPaused(true);
+    }
+  };
+
+  const handlePointerLeave = (e) => {
+    if (e.pointerType === "mouse") {
+      setIsPaused(false);
+    }
+  };
+
   const handlePrev = () => {
     setActiveStep((prev) => (prev > 0 ? prev - 1 : steps.length - 1));
   };
@@ -53,7 +77,29 @@ export default function ProcessSection() {
     setActiveStep((prev) => (prev < steps.length - 1 ? prev + 1 : 0));
   };
 
-  const current = steps[activeStep];
+  const handleTouchStart = (e) => {
+    touchStartXRef.current = e.touches[0].clientX;
+  };
+
+  const handleTouchEnd = (e) => {
+    if (touchStartXRef.current === null) return;
+    const touchEndX = e.changedTouches[0].clientX;
+    const diffX = touchStartXRef.current - touchEndX;
+    if (diffX > 45) {
+      handleNext();
+    } else if (diffX < -45) {
+      handlePrev();
+    }
+    touchStartXRef.current = null;
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === "ArrowLeft") {
+      handlePrev();
+    } else if (e.key === "ArrowRight") {
+      handleNext();
+    }
+  };
 
   return (
     <section className="figma-process-section" id="process">
@@ -66,35 +112,72 @@ export default function ProcessSection() {
         </p>
       </div>
 
-      {/* 6-Step Stepper Bar with Black Lines - Full Screen Width */}
-      <div className="figma-process-stepper-wrap">
-        <div className="figma-process-stepper">
-          {steps.map((s, idx) => (
-            <div
-              key={idx}
-              className={`figma-stepper-item ${idx === steps.length - 1 ? "figma-stepper-item-last" : ""}`}
-            >
+      {/* 6-Step Stepper Bar with Animated Numbers & Connecting Progress Lines */}
+      <div
+        className="figma-process-stepper-wrap"
+        onPointerEnter={handlePointerEnter}
+        onPointerLeave={handlePointerLeave}
+      >
+        <div
+          className="figma-process-stepper"
+          role="tablist"
+          aria-label="Design process steps"
+        >
+          {steps.map((s, idx) => {
+            const isActive = activeStep === idx;
+            const isCompleted = idx < activeStep;
+            return (
               <div
-                className={`figma-step-bubble ${activeStep === idx ? "active" : ""}`}
-                onClick={() => setActiveStep(idx)}
-                id={`step-bubble-${idx + 1}`}
-                role="button"
-                tabIndex={0}
-                aria-label={`Step ${s.num}: ${s.title}`}
+                key={idx}
+                className={`figma-stepper-item ${
+                  idx === steps.length - 1 ? "figma-stepper-item-last" : ""
+                }`}
               >
-                {s.num}
-              </div>
+                <button
+                  type="button"
+                  className={`figma-step-bubble ${isActive ? "active" : ""} ${
+                    isCompleted ? "completed" : ""
+                  }`}
+                  onClick={() => setActiveStep(idx)}
+                  id={`step-bubble-${idx + 1}`}
+                  role="tab"
+                  aria-selected={isActive}
+                  aria-label={`Step ${s.num}: ${s.title}`}
+                >
+                  <span className="figma-step-num">{s.num}</span>
+                </button>
 
-              {idx < steps.length - 1 && <div className="figma-step-line"></div>}
-            </div>
-          ))}
+                {idx < steps.length - 1 && (
+                  <div className="figma-step-line" aria-hidden="true">
+                    <div
+                      className="figma-step-line-progress"
+                      style={{
+                        width: idx < activeStep ? "100%" : "0%",
+                      }}
+                    />
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       </div>
 
       <div className="content-container">
-        {/* Active Step Display Box [Figma Node 52:61, 52:60, 51:27, 244:79] */}
-        <div className="figma-process-card-display">
+        {/* Animated Process Slider Card */}
+        <div
+          className="figma-process-card-display"
+          onPointerEnter={handlePointerEnter}
+          onPointerLeave={handlePointerLeave}
+          onTouchStart={handleTouchStart}
+          onTouchEnd={handleTouchEnd}
+          onKeyDown={handleKeyDown}
+          tabIndex={0}
+          aria-roledescription="carousel"
+          aria-label="Design process steps slider"
+        >
           <button
+            type="button"
             onClick={handlePrev}
             className="figma-proc-arrow-btn figma-proc-arrow-prev"
             id="proc-prev-btn"
@@ -115,25 +198,47 @@ export default function ProcessSection() {
             </svg>
           </button>
 
-          <div className="figma-proc-text-col">
-            <h3 className="figma-proc-title">{current.title}</h3>
-            <p className="figma-proc-desc">{current.desc}</p>
-          </div>
+          <div className="figma-proc-slider-viewport">
+            <div
+              className="figma-proc-slider-track"
+              style={{
+                transform: `translateX(-${activeStep * 100}%)`,
+              }}
+            >
+              {steps.map((s, idx) => {
+                const isActive = activeStep === idx;
+                return (
+                  <div
+                    key={idx}
+                    className={`figma-proc-slide ${isActive ? "active" : ""}`}
+                    role="tabpanel"
+                    aria-hidden={!isActive}
+                  >
+                    <div className="figma-proc-text-col">
+                      <h3 className="figma-proc-title">{s.title}</h3>
+                      <p className="figma-proc-desc">{s.desc}</p>
+                    </div>
 
-          <div className="figma-proc-img-col">
-            <div className="figma-proc-img-frame">
-              <Image
-                src={current.img}
-                alt={current.title}
-                fill
-                sizes="(max-width: 768px) 100vw, (max-width: 1280px) 60vw, 800px"
-                style={{ objectFit: "contain" }}
-                priority
-              />
+                    <div className="figma-proc-img-col">
+                      <div className="figma-proc-img-frame">
+                        <Image
+                          src={s.img}
+                          alt={s.title}
+                          fill
+                          sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 600px"
+                          style={{ objectFit: "contain" }}
+                          priority={idx <= 1}
+                        />
+                      </div>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
           </div>
 
           <button
+            type="button"
             onClick={handleNext}
             className="figma-proc-arrow-btn figma-proc-arrow-next"
             id="proc-next-btn"

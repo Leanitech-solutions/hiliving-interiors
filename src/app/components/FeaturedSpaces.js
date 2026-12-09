@@ -6,17 +6,17 @@ export default function FeaturedSpaces({ onOpenModal }) {
   const cards = [
     {
       title: "Kitchen",
-      img: "/images/figma/sections/figma-featured-card1.png",
+      img: "/images/figma/sections/featured-card-kitchen.png",
       alt: "Kitchen interior design with modern glossy cabinetry and warm lighting",
     },
     {
       title: "Tv Unit",
-      img: "/images/figma/sections/figma-featured-card2.png",
+      img: "/images/figma/sections/featured-card-tv.png",
       alt: "Minimalist modern TV entertainment unit with ambient wall lighting",
     },
     {
       title: "Bedroom",
-      img: "/images/figma/sections/figma-featured-card3.png",
+      img: "/images/figma/sections/featured-card-bedroom.png",
       alt: "Luxury master bedroom with fluted wall panel and plush platform bed",
     },
   ];
@@ -45,8 +45,8 @@ export default function FeaturedSpaces({ onOpenModal }) {
               <Image
                 src={c.img}
                 alt={c.alt}
-                width={415}
-                height={514}
+                width={423}
+                height={490}
                 style={{ width: "100%", height: "auto", display: "block", borderRadius: "38px 38px 16px 16px" }}
                 priority={i === 0}
               />

@@ -1,0 +1,117 @@
+{
+  "$instruction": "⚠️ DO NOT EDIT DIRECTLY. Use the TODO MCP tools (todo_get_tasks, todo_add_tasks, todo_update_tasks, todo_delete_tasks, todo_clear_category) to ensure live VS Code UI synchronization.",
+  "tasks": [
+    {
+      "id": "1795335296465b2pni",
+      "title": "Update Navbar dropdown to Services with 12 room creation links and make Projects a direct link",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795335296465o58mx9",
+      "title": "Remove slider badges from BeforeAfterSlider",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795335296465rzy02m",
+      "title": "Verify build and test navigation in browser",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795335574513yfl4ts",
+      "title": "Update Navbar links: connect Projects to /projects and Testimonials to /testimonials",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795336068446nev3qa",
+      "title": "Remove ServiceNavigationPills component from service detail pages",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795336213554qh9hl",
+      "title": "Remove Comprehensive Offerings badge from /services page",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "17953363652899tuonm",
+      "title": "Connect breadcrumbs Services link to /services on sub services pages",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795336469650899evn",
+      "title": "Use common CtaBanner on /services and sub services pages",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795336724112fuvjc",
+      "title": "Update homepage BeforeAfterSlider beforeImage to specified image",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795337507039wp3ro",
+      "title": "Create ServiceCarousel component and update ServiceStylesGallery for single vs carousel display",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795337507039ni68r",
+      "title": "Update servicesData.js with exact single images and carousel images matching Figma order",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795337507039nc1q9i",
+      "title": "Verify styling in browser and test Next.js build",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795350536807zoe3s",
+      "title": "Segregate all 12 services and style images into temporary arrangement folder for user manual arrangement",
+      "category": "Completed",
+      "dueDate": null,
+      "completed": true
+    },
+    {
+      "id": "1795361318416hm53x",
+      "title": "Scan and verify manual sorting in temporary_services_arrangement for conflicts, order, and integrity",
+      "category": "TODO",
+      "dueDate": null,
+      "completed": false
+    },
+    {
+      "id": "1795361506673sj7fob",
+      "title": "Sync manual service images arrangement into servicesData.js and H assets upon user confirmation",
+      "category": "TODO",
+      "dueDate": null,
+      "completed": false
+    },
+    {
+      "id": "1795566217336n4csi",
+      "title": "Copy all 123 uncompressed raw images into D: drive public/images/services and remove NTFS junction",
+      "category": "TODO",
+      "dueDate": null,
+      "completed": false
+    }
+  ]
+}

@@ -1,19 +1,24 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
 export default function ExploreProjectsSection({ onOpenModal }) {
   const projects = [
     {
+      id: "urban-haven",
       title: "Urban Haven Residence",
       location: "Whitefield, Bangalore",
-      img: "/images/figma/project-serenity-villa.png",
+      href: "/projects/urban-haven",
+      img: "/images/figma/project/Urban Haven Residence.png",
       alt: "Urban Haven Residence luxury kitchen and dining interior in Whitefield Bangalore",
     },
     {
+      id: "serenity-villa",
       title: "Serenity Villa",
       location: "Sarjapur Road, Bangalore",
-      img: "/images/figma/project-urban-haven.png",
+      href: "/projects/serenity-villa",
+      img: "/images/figma/project/Serenity Villa.png",
       alt: "Serenity Villa modern living room interior on Sarjapur Road Bangalore",
     },
   ];
@@ -34,12 +39,11 @@ export default function ExploreProjectsSection({ onOpenModal }) {
         {/* 2 Big Project Cards [Figma Node 246:16 - 246:32] */}
         <div className="figma-projects-grid">
           {projects.map((p, idx) => (
-            <div
-              key={idx}
+            <Link
+              key={p.id}
+              href={p.href}
               className="figma-project-card"
-              onClick={onOpenModal}
-              role="button"
-              tabIndex={0}
+              aria-label={`View ${p.title} project details`}
             >
               <div className="figma-proj-img-wrap">
                 <Image
@@ -62,14 +66,14 @@ export default function ExploreProjectsSection({ onOpenModal }) {
                   <span>{p.location}</span>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
 
         {/* Exact Figma "View All Projects" Button [Node 246:33] */}
         <div className="figma-proj-btn-wrap">
-          <button
-            onClick={onOpenModal}
+          <Link
+            href="/projects"
             className="figma-view-all-projects-btn"
             id="projects-explore-more-btn"
           >
@@ -78,7 +82,7 @@ export default function ExploreProjectsSection({ onOpenModal }) {
               <line x1="5" y1="12" x2="19" y2="12"></line>
               <polyline points="12 5 19 12 12 19"></polyline>
             </svg>
-          </button>
+          </Link>
         </div>
       </div>
     </section>
