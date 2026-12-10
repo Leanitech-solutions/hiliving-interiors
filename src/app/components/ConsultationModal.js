@@ -1,29 +1,101 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
+
+const WEB3FORMS_ACCESS_KEY = "269be4bd-9d49-4bb5-95e6-be7a63edc960";
+
+const INITIAL_FORM_DATA = {
+  name: "",
+  phone: "",
+  email: "",
+  city: "",
+  propertyType: "",
+  propertySize: "",
+  propertyStage: "",
+  projectNotes: "",
+};
 
 export default function ConsultationModal({ isOpen, onClose }) {
-  const [formData, setFormData] = useState({
-    name: "",
-    phone: "",
-    email: "",
-    city: "",
-    propertyType: "",
-    propertySize: "",
-    propertyStage: "",
-    projectNotes: "",
-  });
-  const [submitted, setSubmitted] = useState(false);
+  const [formData, setFormData] = useState(INITIAL_FORM_DATA);
+  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [errorMsg, setErrorMsg] = useState("");
+  const [toast, setToast] = useState(null);
+  const toastTimerRef = useRef(null);
 
-  if (!isOpen) return null;
+  useEffect(() => {
+    return () => {
+      if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    };
+  }, []);
 
-  const handleSubmit = (e) => {
+  const dismissToast = () => {
+    if (toastTimerRef.current) {
+      clearTimeout(toastTimerRef.current);
+      toastTimerRef.current = null;
+    }
+    setToast(null);
+  };
+
+  const showSuccessToast = (clientName) => {
+    if (toastTimerRef.current) clearTimeout(toastTimerRef.current);
+    setToast({
+      title: "Consultation Request Sent!",
+      message: `Thank you${clientName ? `, ${clientName}` : ""}. Our design team will reach out shortly.`,
+    });
+    toastTimerRef.current = setTimeout(() => {
+      setToast(null);
+      toastTimerRef.current = null;
+    }, 4500);
+  };
+
+  const handleClose = () => {
+    setErrorMsg("");
+    setFormData(INITIAL_FORM_DATA);
+    onClose();
+  };
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      onClose();
-    }, 3500);
+    if (isSubmitting) return;
+
+    setIsSubmitting(true);
+    setErrorMsg("");
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+        },
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          subject: `New Free Consultation Request - ${formData.name}`,
+          from_name: "HiLiving Interiors Website",
+          name: formData.name,
+          phone: formData.phone,
+          email: formData.email,
+          city: formData.city,
+          property_type: formData.propertyType || "Not specified",
+          property_size_sqft: formData.propertySize || "Not specified",
+          property_stage: formData.propertyStage || "Not specified",
+          project_notes: formData.projectNotes || "Not specified",
+        }),
+      });
+
+      const result = await response.json();
+      if (!response.ok || !result.success) {
+        throw new Error(result.message || "Unable to submit your request. Please try again.");
+      }
+
+      const clientName = formData.name.trim();
+      handleClose();
+      showSuccessToast(clientName);
+    } catch (err) {
+      setErrorMsg(err?.message || "Something went wrong. Please try again.");
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const propertyTypes = [
@@ -127,38 +199,47 @@ export default function ConsultationModal({ isOpen, onClose }) {
   ];
 
   return (
-    <div className="figma-modal-overlay" onClick={onClose} id="consultation-modal-overlay">
-      <div
-        className="figma-modal-box"
-        onClick={(e) => e.stopPropagation()}
-        id="consultation-modal-box"
-      >
-        <button className="figma-modal-close" onClick={onClose} aria-label="Close modal">
-          ✕
-        </button>
-
-        <div className="figma-modal-scroll">
-          {submitted ? (
-          <div style={{ textAlign: "center", padding: "40px 10px" }}>
-            <div style={{ fontSize: "3rem", marginBottom: "16px" }}>🎉</div>
-            <h3 style={{ fontFamily: "var(--font-heading)", fontSize: "1.6rem", fontWeight: 800, color: "#522504", marginBottom: "10px" }}>
-              Consultation Scheduled!
-            </h3>
-            <p style={{ color: "#554A40", fontSize: "0.98rem", lineHeight: 1.6, maxWidth: "420px", margin: "0 auto 20px" }}>
-              Thank you, <strong>{formData.name}</strong>. Our senior interior designer will get in touch with you shortly at{" "}
-              <strong>{formData.phone}</strong> to discuss your <strong>{formData.propertyType}</strong> project.
-            </p>
-            <button
-              type="button"
-              className="figma-modal-submit-btn"
-              style={{ maxWidth: "220px", margin: "0 auto" }}
-              onClick={onClose}
-            >
-              Done
-            </button>
+    <>
+      {toast && (
+        <div
+          className="consultation-toast"
+          role="status"
+          aria-live="polite"
+          id="consultation-toast"
+        >
+          <div className="consultation-toast-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round">
+              <polyline points="20 6 9 17 4 12" />
+            </svg>
           </div>
-        ) : (
-          <div>
+          <div className="consultation-toast-body">
+            <div className="consultation-toast-title">{toast.title}</div>
+            <div className="consultation-toast-msg">{toast.message}</div>
+          </div>
+          <button
+            type="button"
+            className="consultation-toast-close"
+            onClick={dismissToast}
+            aria-label="Dismiss notification"
+          >
+            ✕
+          </button>
+        </div>
+      )}
+
+      {isOpen && (
+        <div className="figma-modal-overlay" onClick={handleClose} id="consultation-modal-overlay">
+          <div
+            className="figma-modal-box"
+            onClick={(e) => e.stopPropagation()}
+            id="consultation-modal-box"
+          >
+            <button className="figma-modal-close" onClick={handleClose} aria-label="Close modal">
+              ✕
+            </button>
+
+            <div className="figma-modal-scroll">
+              <div>
             {/* Header with Calendar Badge and Title */}
             <div className="figma-modal-header">
               <div className="figma-modal-cal-badge">
@@ -312,9 +393,32 @@ export default function ConsultationModal({ isOpen, onClose }) {
                 />
               </div>
 
+              {errorMsg && (
+                <p
+                  role="alert"
+                  style={{
+                    color: "#B42318",
+                    backgroundColor: "#FEF3F2",
+                    border: "1px solid #FECDCA",
+                    borderRadius: "10px",
+                    padding: "10px 14px",
+                    fontSize: "0.88rem",
+                    marginBottom: "14px",
+                  }}
+                >
+                  {errorMsg}
+                </p>
+              )}
+
               {/* CTA Submit Button */}
-              <button type="submit" className="figma-modal-submit-btn" id="modal-submit-btn">
-                Book Free Consultation
+              <button
+                type="submit"
+                className="figma-modal-submit-btn"
+                id="modal-submit-btn"
+                disabled={isSubmitting}
+                style={isSubmitting ? { opacity: 0.75, cursor: "not-allowed" } : undefined}
+              >
+                {isSubmitting ? "Sending..." : "Book Free Consultation"}
               </button>
 
               {/* Security Note */}
@@ -327,9 +431,10 @@ export default function ConsultationModal({ isOpen, onClose }) {
               </div>
             </form>
           </div>
-        )}
         </div>
       </div>
     </div>
+      )}
+    </>
   );
 }
