@@ -40,6 +40,24 @@ const videosData = [
     location: "Garudadri Gardens",
     tag: "3BHK Full Interior",
   },
+  {
+    id: "client-testimonial-5",
+    src: "/videos/testimonials/client-testimonial-5.mp4",
+    poster: "/videos/testimonials/thumb_client-testimonial-5.jpg",
+    title: "Couple's Home Interior Story",
+    client: "Homeowner Testimonial",
+    location: "Bangalore",
+    tag: "Full Home Interior",
+  },
+  {
+    id: "DRW9N83koRd",
+    src: "/videos/testimonials/DRW9N83koRd.mp4",
+    poster: "/videos/testimonials/thumb_DRW9N83koRd.jpg",
+    title: "Bespoke Home Transformation",
+    client: "Homeowner Testimonial",
+    location: "Bangalore",
+    tag: "Full Home Interior",
+  },
 ];
 
 export default function TestimonialsExperience() {
