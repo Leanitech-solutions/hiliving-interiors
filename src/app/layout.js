@@ -1,5 +1,6 @@
 import "./globals.css";
 import NavigationLoader from "./components/NavigationLoader";
+import FloatingContactButtons from "./components/FloatingContactButtons";
 import ScrollToTopButton from "./components/ScrollToTopButton";
 
 export const metadata = {
@@ -48,6 +49,7 @@ export default function RootLayout({ children }) {
       <body>
         <NavigationLoader />
         {children}
+        <FloatingContactButtons />
         <ScrollToTopButton />
       </body>
     </html>

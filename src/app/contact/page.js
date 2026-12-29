@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Navbar from "../components/Navbar";
 import ContactHero from "../components/contact/ContactHero";
+import ContactFormSection from "../components/contact/ContactFormSection";
 import CtaBanner from "../components/CtaBanner";
 import Footer from "../components/Footer";
 import ConsultationModal from "../components/ConsultationModal";
@@ -18,7 +19,10 @@ export default function ContactPage() {
       {/* 2. Contact Hero + Info Cards */}
       <ContactHero />
 
-      {/* 3. CTA Banner */}
+      {/* 3. Callback / Enquiry Form */}
+      <ContactFormSection />
+
+      {/* 4. CTA Banner */}
       <CtaBanner onOpenModal={() => setModalOpen(true)} />
 
       {/* 4. Footer */}

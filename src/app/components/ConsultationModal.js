@@ -12,7 +12,10 @@ const INITIAL_FORM_DATA = {
   propertyType: "",
   propertySize: "",
   propertyStage: "",
+  preferredDate: "",
+  preferredTime: "",
   projectNotes: "",
+  botcheck: "",
 };
 
 export default function ConsultationModal({ isOpen, onClose }) {
@@ -57,6 +60,7 @@ export default function ConsultationModal({ isOpen, onClose }) {
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (isSubmitting) return;
+    if (formData.botcheck) return;
 
     setIsSubmitting(true);
     setErrorMsg("");
@@ -79,7 +83,10 @@ export default function ConsultationModal({ isOpen, onClose }) {
           property_type: formData.propertyType || "Not specified",
           property_size_sqft: formData.propertySize || "Not specified",
           property_stage: formData.propertyStage || "Not specified",
+          preferred_date: formData.preferredDate || "Flexible",
+          preferred_time: formData.preferredTime || "Flexible",
           project_notes: formData.projectNotes || "Not specified",
+          botcheck: false,
         }),
       });
 
@@ -381,6 +388,50 @@ export default function ConsultationModal({ isOpen, onClose }) {
                   })}
                 </div>
               </div>
+
+              {/* Preferred Consultation Date & Time */}
+              <div className="figma-modal-contact-grid" style={{ marginBottom: "16px" }}>
+                <div>
+                  <label className="figma-modal-label" htmlFor="modal-pref-date">
+                    Preferred Date (Optional)
+                  </label>
+                  <input
+                    id="modal-pref-date"
+                    type="date"
+                    className="figma-modal-size-input"
+                    value={formData.preferredDate}
+                    onChange={(e) => setFormData({ ...formData, preferredDate: e.target.value })}
+                  />
+                </div>
+                <div>
+                  <label className="figma-modal-label" htmlFor="modal-pref-time">
+                    Preferred Time (Optional)
+                  </label>
+                  <select
+                    id="modal-pref-time"
+                    className="figma-modal-size-input"
+                    value={formData.preferredTime}
+                    onChange={(e) => setFormData({ ...formData, preferredTime: e.target.value })}
+                  >
+                    <option value="">Any time</option>
+                    <option value="10:00 AM – 12:00 PM">10:00 AM – 12:00 PM</option>
+                    <option value="12:00 PM – 3:00 PM">12:00 PM – 3:00 PM</option>
+                    <option value="3:00 PM – 5:30 PM">3:00 PM – 5:30 PM</option>
+                    <option value="5:30 PM – 7:00 PM">5:30 PM – 7:00 PM</option>
+                  </select>
+                </div>
+              </div>
+
+              <input
+                type="checkbox"
+                name="botcheck"
+                checked={Boolean(formData.botcheck)}
+                onChange={(e) => setFormData({ ...formData, botcheck: e.target.checked ? "1" : "" })}
+                tabIndex={-1}
+                autoComplete="off"
+                style={{ position: "absolute", left: "-9999px", opacity: 0 }}
+                aria-hidden="true"
+              />
 
               {/* Tell Us About Your Project */}
               <div style={{ marginBottom: "18px" }}>

@@ -3,7 +3,7 @@
 import { useState } from "react";
 
 export default function FaqSection() {
-  const [openIdx, setOpenIdx] = useState(null);
+  const [openIdx, setOpenIdx] = useState(0);
 
   const faqs = [
     {
@@ -20,7 +20,15 @@ export default function FaqSection() {
     },
     {
       q: "How is the project pricing calculated?",
-      a: "Our pricing is transparent and itemized based on exact surface area, core materials (Century/Greenply BWP ply, HDHMR), finishes (acrylic, laminate, PU, veneer), and hardware fittings (Hettich, Hafele, Blum) with zero hidden costs.",
+      a: "Our pricing is transparent and itemized based on exact surface area, core materials (BWP ply, HDHMR), finishes (acrylic, laminate, PU, veneer), and hardware fittings with zero hidden costs.",
+    },
+    {
+      q: "Do you offer a warranty and free site visit?",
+      a: "Yes. We provide a free initial design consultation and site measurement visit in Bangalore, along with a 10-year warranty on modular cabinetry and workmanship.",
+    },
+    {
+      q: "What are the payment stages?",
+      a: "Payments are structured in clear milestone stages — starting with a booking advance for design & 3D modeling, followed by production sign-off, material dispatch, and final handover after your quality inspection.",
     },
   ];
 
@@ -38,15 +46,24 @@ export default function FaqSection() {
               <div
                 key={i}
                 className={`figma-faq-item ${isOpen ? "open" : ""}`}
-                onClick={() => setOpenIdx(isOpen ? -1 : i)}
                 id={`figma-faq-${i}`}
               >
-                <div className="figma-faq-header">
+                <button
+                  type="button"
+                  className="figma-faq-header"
+                  onClick={() => setOpenIdx(isOpen ? -1 : i)}
+                  aria-expanded={isOpen}
+                  aria-controls={`figma-faq-panel-${i}`}
+                >
                   <span className="figma-faq-q">{f.q}</span>
-                  <div className="figma-faq-plus">+</div>
-                </div>
+                  <span className="figma-faq-plus" aria-hidden="true">+</span>
+                </button>
 
-                {isOpen && <p className="figma-faq-a">{f.a}</p>}
+                {isOpen && (
+                  <p className="figma-faq-a" id={`figma-faq-panel-${i}`}>
+                    {f.a}
+                  </p>
+                )}
               </div>
             );
           })}

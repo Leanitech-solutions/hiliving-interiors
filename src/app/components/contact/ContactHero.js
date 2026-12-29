@@ -122,14 +122,14 @@ const contactCards = [
     icon: <WhatsAppIcon />,
     label: "WhatsApp Us",
     sub: "Share your queries instantly.",
-    href: "https://wa.me/919844777145",
+    href: "https://wa.me/919844777145?text=Hi%20HiLiving%20Interiors%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services.",
   },
   {
     id: "email",
     icon: <MailIcon />,
     label: "Email Us",
     sub: "Send us your enquiry.",
-    href: "mailto:hello@hiliving.in",
+    href: "mailto:hello@hilivinginteriors.in",
   },
 ];
 
@@ -153,7 +153,7 @@ export default function ContactHero() {
 
           {/* Headline */}
           <h1 className="contact-hero-h1">
-            <span className="contact-hero-h1-main">Let's Talk About</span>
+            <span className="contact-hero-h1-main">Let&apos;s Talk About</span>
             <span className="contact-hero-h1-sub">Your Space</span>
           </h1>
 
@@ -163,7 +163,7 @@ export default function ContactHero() {
           {/* Body text */}
           <p className="contact-hero-body">
             Whether you have a question, an idea, or need guidance with your
-            interiors, we're here to help. Reach out to our team through your
+            interiors, we&apos;re here to help. Reach out to our team through your
             preferred channel.
           </p>
 

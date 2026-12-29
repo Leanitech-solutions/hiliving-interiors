@@ -93,7 +93,7 @@ export default function Footer() {
               <li><Link href="/services">Services</Link></li>
               <li><Link href="/projects">Projects</Link></li>
               <li><Link href="/testimonials">Testimonials</Link></li>
-              <li><Link href="/#footer">Contact</Link></li>
+              <li><Link href="/contact">Contact</Link></li>
             </ul>
           </div>
 
@@ -111,18 +111,43 @@ export default function Footer() {
             </div>
 
             <div className="figma-footer-contact-item">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
               </svg>
-              <span>+91 9844777145, 9964777145</span>
+              <span>
+                <a href="tel:+919844777145">+91 9844777145</a>,{" "}
+                <a href="tel:+919964777145">9964777145</a>
+              </span>
             </div>
 
             <div className="figma-footer-contact-item">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M12 2a10 10 0 0 0-8.66 15.02L2 22l5.12-1.33A10 10 0 1 0 12 2Z" />
+                <path d="M9.1 8.8c.2-.5.5-.5.8-.5h.4c.2 0 .4.1.5.4l.7 1.6c.1.2.1.5-.1.7l-.5.6c.5.9 1.3 1.7 2.2 2.2l.6-.5c.2-.2.5-.2.7-.1l1.6.7c.3.1.4.3.4.5v.4c0 .3 0 .6-.5.8-.6.3-1.9.4-3.7-.4-1.9-.9-3.4-2.4-4.3-4.3-.8-1.8-.7-3.1-.4-3.7Z" />
+              </svg>
+              <a
+                href="https://wa.me/919844777145?text=Hi%20HiLiving%20Interiors%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services."
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                WhatsApp: +91 9844777145
+              </a>
+            </div>
+
+            <div className="figma-footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                 <rect x="2" y="4" width="20" height="16" rx="2" />
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
               </svg>
-              <span>hello@hilivinginteriors.in</span>
+              <a href="mailto:hello@hilivinginteriors.in">hello@hilivinginteriors.in</a>
+            </div>
+
+            <div className="figma-footer-contact-item">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+              <span>Mon – Sat: 10:00 AM – 7:00 PM</span>
             </div>
           </div>
         </div>

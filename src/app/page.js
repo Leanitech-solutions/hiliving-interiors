@@ -15,6 +15,7 @@ import FaqSection from "./components/FaqSection";
 import CtaBanner from "./components/CtaBanner";
 import Footer from "./components/Footer";
 import ConsultationModal from "./components/ConsultationModal";
+import EnquiryPrompt from "./components/EnquiryPrompt";
 
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -62,6 +63,9 @@ export default function Home() {
 
       {/* Interactive Consultation Modal */}
       <ConsultationModal isOpen={modalOpen} onClose={() => setModalOpen(false)} />
+
+      {/* Non-intrusive Quick Enquiry Prompt (Once per session) */}
+      <EnquiryPrompt />
     </div>
   );
 }

@@ -1,51 +1,92 @@
 "use client";
 
+import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
-export default function ProjectsGrid({ onOpenModal }) {
-  const projects = [
-    {
-      id: "urban-haven",
-      title: "Urban Haven Residence",
-      location: "White Field, Banglore",
-      img: "/images/figma/project/Urban Haven Residence.png",
-      alt: "Urban Haven Residence contemporary luxury interior by Hiliving Interiors in Whitefield Bangalore",
-    },
-    {
-      id: "serenity-villa",
-      title: "Serenity Villa",
-      location: "Sarjapur Road, Bangalore",
-      img: "/images/figma/project/Serenity Villa.png",
-      alt: "Serenity Villa modern luxury villa living room on Sarjapur Road Bangalore",
-    },
-    {
-      id: "maple-heights",
-      title: "Maple Heights Apartment",
-      location: "Indiranagar, Bangalore",
-      img: "/images/figma/project/Maple Heights Apartment.png",
-      alt: "Maple Heights Apartment elegant living and pooja interior in Indiranagar Bangalore",
-    },
-    {
-      id: "the-oak-residence",
-      title: "The Oak Residence",
-      location: "Jayanagar, Bangalore",
-      img: "/images/figma/project/The Oak Residence.png",
-      alt: "The Oak Residence warm wooden textures and spacious living room in Jayanagar Bangalore",
-    },
-  ];
+const PROJECTS = [
+  {
+    id: "urban-haven",
+    category: "Apartment",
+    title: "Urban Haven Residence",
+    location: "Whitefield, Bangalore",
+    img: "/images/figma/project/Urban Haven Residence.png",
+    alt: "Urban Haven Residence contemporary luxury interior by Hiliving Interiors in Whitefield Bangalore",
+  },
+  {
+    id: "serenity-villa",
+    category: "Villa",
+    title: "Serenity Villa",
+    location: "Sarjapur Road, Bangalore",
+    img: "/images/figma/project/Serenity Villa.png",
+    alt: "Serenity Villa modern luxury villa living room on Sarjapur Road Bangalore",
+  },
+  {
+    id: "maple-heights",
+    category: "Apartment",
+    title: "Maple Heights Apartment",
+    location: "Indiranagar, Bangalore",
+    img: "/images/figma/project/Maple Heights Apartment.png",
+    alt: "Maple Heights Apartment elegant living and pooja interior in Indiranagar Bangalore",
+  },
+  {
+    id: "the-oak-residence",
+    category: "Full Home",
+    title: "The Oak Residence",
+    location: "Jayanagar, Bangalore",
+    img: "/images/figma/project/The Oak Residence.png",
+    alt: "The Oak Residence warm wooden textures and spacious living room in Jayanagar Bangalore",
+  },
+];
+
+const FILTERS = ["All", "Apartment", "Villa", "Full Home"];
+
+export default function ProjectsGrid() {
+  const [activeFilter, setActiveFilter] = useState("All");
+
+  const filteredProjects =
+    activeFilter === "All"
+      ? PROJECTS
+      : PROJECTS.filter((p) => p.category === activeFilter);
 
   return (
     <section className="projects-grid-section" id="projects-grid">
       <div className="projects-grid-container">
+        <div
+          className="projects-filter-bar"
+          role="tablist"
+          aria-label="Filter projects by property type"
+        >
+          {FILTERS.map((filter) => {
+            const isActive = activeFilter === filter;
+            return (
+              <button
+                key={filter}
+                type="button"
+                role="tab"
+                aria-selected={isActive}
+                className={`projects-filter-pill${isActive ? " is-active" : ""}`}
+                onClick={() => setActiveFilter(filter)}
+              >
+                {filter === "All" ? "All Projects" : filter}
+              </button>
+            );
+          })}
+        </div>
+
         <div className="projects-cards-grid">
-          {projects.map((p, idx) => (
+          {filteredProjects.map((p, idx) => (
             <Link
               key={p.id}
               href={`/projects/${p.id}`}
               className="projects-card"
               aria-label={`View ${p.title} project details`}
-              style={{ textDecoration: "none", color: "inherit", display: "flex", flexDirection: "column" }}
+              style={{
+                textDecoration: "none",
+                color: "inherit",
+                display: "flex",
+                flexDirection: "column",
+              }}
             >
               <div className="projects-card-img-wrap">
                 <Image
