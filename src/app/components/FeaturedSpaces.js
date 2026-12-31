@@ -47,6 +47,7 @@ export default function FeaturedSpaces({ onOpenModal }) {
                 alt={c.alt}
                 width={423}
                 height={490}
+                sizes="(max-width: 768px) 100vw, 320px"
                 style={{ width: "100%", height: "auto", display: "block", borderRadius: "38px 38px 16px 16px" }}
                 priority={i === 0}
               />

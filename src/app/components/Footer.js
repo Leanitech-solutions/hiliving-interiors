@@ -76,7 +76,7 @@ export default function Footer() {
 
           {/* Col 2 - Services */}
           <div className="figma-footer-col">
-            <h4 className="figma-footer-heading">Services</h4>
+            <h3 className="figma-footer-heading">Services</h3>
             <ul className="figma-footer-list">
               <li><Link href="/services">Residential Design</Link></li>
               <li><Link href="/services">End-to-end</Link></li>
@@ -87,7 +87,7 @@ export default function Footer() {
 
           {/* Col 3 - Quick Links */}
           <div className="figma-footer-col">
-            <h4 className="figma-footer-heading">Quick Links</h4>
+            <h3 className="figma-footer-heading">Quick Links</h3>
             <ul className="figma-footer-list">
               <li><Link href="/about">About</Link></li>
               <li><Link href="/services">Services</Link></li>
@@ -99,7 +99,7 @@ export default function Footer() {
 
           {/* Col 4 - Contact */}
           <div className="figma-footer-col figma-footer-col-contact">
-            <h4 className="figma-footer-heading">Contact</h4>
+            <h3 className="figma-footer-heading">Contact</h3>
             <div className="figma-footer-contact-item">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E3B45C" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                 <path d="M12 21c-4-4.5-8-8.5-8-12a8 8 0 1 1 16 0c0 3.5-4 7.5-8 12z" />

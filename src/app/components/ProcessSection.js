@@ -225,9 +225,9 @@ export default function ProcessSection() {
                           src={s.img}
                           alt={s.title}
                           fill
-                          sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 600px"
+                          sizes="(max-width: 768px) 90vw, 340px"
                           style={{ objectFit: "contain" }}
-                          priority={idx <= 1}
+                          priority={idx === 0}
                         />
                       </div>
                     </div>

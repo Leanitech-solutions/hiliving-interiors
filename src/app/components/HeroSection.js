@@ -8,7 +8,9 @@ export default function HeroSection({ onOpenModal }) {
         src="/images/figma/hero-bg.png"
         alt="Crafting Timeless Interiors"
         fill
+        sizes="100vw"
         priority
+        fetchPriority="high"
         className="figma-hero-bg"
       />
       <div className="figma-hero-overlay"></div>

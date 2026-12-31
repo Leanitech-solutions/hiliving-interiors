@@ -1,16 +1,59 @@
 "use client";
 
+import { useEffect, useState } from "react";
+
+const SCROLL_SHOW_THRESHOLD = 320;
 const WHATSAPP_URL =
-  "https://wa.me/919844777145?text=Hi%20HiLiving%20Interiors%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services.";
-const PHONE_URL = "tel:+919844777145";
+  "https://wa.me/919964777145?text=Hi%20HiLiving%20Interiors%2C%20I%20would%20like%20to%20enquire%20about%20interior%20design%20services.";
+const PHONE_URL = "tel:+919964777145";
 
 /**
  * Global floating WhatsApp and Call Now contact buttons rendered on every page.
+ * Slides up smoothly when ScrollToTopButton is visible, and rests at the bottom
+ * corner when near the top of the page.
  */
 export default function FloatingContactButtons() {
+  const [liftForScrollTop, setLiftForScrollTop] = useState(false);
+
+  useEffect(() => {
+    let rafId = 0;
+
+    const syncScroll = () => {
+      rafId = 0;
+      const scrollRoot = document.scrollingElement || document.documentElement;
+      const scrollTop =
+        window.scrollY || scrollRoot.scrollTop || document.body.scrollTop || 0;
+      const next = scrollTop > SCROLL_SHOW_THRESHOLD;
+      setLiftForScrollTop((prev) => (prev === next ? prev : next));
+    };
+
+    const scheduleSync = () => {
+      if (rafId) return;
+      rafId = window.requestAnimationFrame(syncScroll);
+    };
+
+    scheduleSync();
+    window.addEventListener("scroll", scheduleSync, { passive: true });
+    document.addEventListener("scroll", scheduleSync, {
+      capture: true,
+      passive: true,
+    });
+    window.addEventListener("resize", scheduleSync, { passive: true });
+
+    return () => {
+      if (rafId) {
+        window.cancelAnimationFrame(rafId);
+        rafId = 0;
+      }
+      window.removeEventListener("scroll", scheduleSync);
+      document.removeEventListener("scroll", scheduleSync, { capture: true });
+      window.removeEventListener("resize", scheduleSync);
+    };
+  }, []);
+
   return (
     <div
-      className="floating-contact-dock"
+      className={`floating-contact-dock${liftForScrollTop ? " has-scroll-top" : ""}`}
       role="region"
       aria-label="Quick contact options"
     >
@@ -19,8 +62,8 @@ export default function FloatingContactButtons() {
         target="_blank"
         rel="noopener noreferrer"
         className="floating-contact-btn floating-contact-whatsapp"
-        aria-label="WhatsApp Us on +91 98447 77145"
-        title="WhatsApp Us (+91 98447 77145)"
+        aria-label="WhatsApp Us on +91 99647 77145"
+        title="WhatsApp Us (+91 99647 77145)"
       >
         <svg
           width="19"
@@ -42,8 +85,8 @@ export default function FloatingContactButtons() {
       <a
         href={PHONE_URL}
         className="floating-contact-btn floating-contact-call"
-        aria-label="Call Now at +91 98447 77145"
-        title="Call Now (+91 98447 77145)"
+        aria-label="Call Now at +91 99647 77145"
+        title="Call Now (+91 99647 77145)"
       >
         <svg
           width="18"

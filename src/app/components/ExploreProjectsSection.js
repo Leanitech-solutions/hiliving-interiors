@@ -43,7 +43,6 @@ export default function ExploreProjectsSection({ onOpenModal }) {
               key={p.id}
               href={p.href}
               className="figma-project-card"
-              aria-label={`View ${p.title} project details`}
             >
               <div className="figma-proj-img-wrap">
                 <Image
