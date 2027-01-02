@@ -6,8 +6,8 @@ import Image from "next/image";
 const videosData = [
   {
     id: "DWYvWHXkgHY",
-    src: "/videos/testimonials/DWYvWHXkgHY.mp4",
-    poster: "/videos/testimonials/thumb_DWYvWHXkgHY.jpg",
+    src: "https://res.cloudinary.com/g0vjdx0h/video/upload/v1798790155/hiliving/videos/testimonials/DWYvWHXkgHY.mp4",
+    poster: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790155/hiliving/videos/testimonials/thumb_DWYvWHXkgHY.jpg",
     title: "Dream Home Interior Experience",
     client: "Homeowner Testimonial",
     location: "Bangalore",
@@ -15,8 +15,8 @@ const videosData = [
   },
   {
     id: "DTFpe2YElqS",
-    src: "/videos/testimonials/DTFpe2YElqS.mp4",
-    poster: "/videos/testimonials/thumb_DTFpe2YElqS.jpg",
+    src: "https://res.cloudinary.com/g0vjdx0h/video/upload/v1798790157/hiliving/videos/testimonials/DTFpe2YElqS.mp4",
+    poster: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790154/hiliving/videos/testimonials/thumb_DTFpe2YElqS.jpg",
     title: "Kids Room & Study Unit Tour",
     client: "Family Residence",
     location: "Bangalore",
@@ -24,8 +24,8 @@ const videosData = [
   },
   {
     id: "DUYEsCwkgGV",
-    src: "/videos/testimonials/DUYEsCwkgGV.mp4",
-    poster: "/videos/testimonials/thumb_DUYEsCwkgGV.jpg",
+    src: "https://res.cloudinary.com/g0vjdx0h/video/upload/v1798790152/hiliving/videos/testimonials/DUYEsCwkgGV.mp4",
+    poster: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790155/hiliving/videos/testimonials/thumb_DUYEsCwkgGV.jpg",
     title: "Living & Modular Interior Journey",
     client: "Couple's Experience",
     location: "Bangalore",
@@ -33,8 +33,8 @@ const videosData = [
   },
   {
     id: "DSH08d5kiR2",
-    src: "/videos/testimonials/DSH08d5kiR2.mp4",
-    poster: "/videos/testimonials/thumb_DSH08d5kiR2.jpg",
+    src: "https://res.cloudinary.com/g0vjdx0h/video/upload/v1798790155/hiliving/videos/testimonials/DSH08d5kiR2.mp4",
+    poster: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790154/hiliving/videos/testimonials/thumb_DSH08d5kiR2.jpg",
     title: "Garudadri Gardens Complete Tour",
     client: "Vinay Vinayak & Family",
     location: "Garudadri Gardens",
@@ -42,8 +42,8 @@ const videosData = [
   },
   {
     id: "client-testimonial-5",
-    src: "/videos/testimonials/client-testimonial-5.mp4",
-    poster: "/videos/testimonials/thumb_client-testimonial-5.jpg",
+    src: "https://res.cloudinary.com/g0vjdx0h/video/upload/v1798790217/hiliving/videos/testimonials/client-testimonial-5.mp4",
+    poster: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790153/hiliving/videos/testimonials/thumb_client-testimonial-5.jpg",
     title: "Couple's Home Interior Story",
     client: "Homeowner Testimonial",
     location: "Bangalore",
@@ -51,8 +51,8 @@ const videosData = [
   },
   {
     id: "DRW9N83koRd",
-    src: "/videos/testimonials/DRW9N83koRd.mp4",
-    poster: "/videos/testimonials/thumb_DRW9N83koRd.jpg",
+    src: "https://res.cloudinary.com/g0vjdx0h/video/upload/v1798790153/hiliving/videos/testimonials/DRW9N83koRd.mp4",
+    poster: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790154/hiliving/videos/testimonials/thumb_DRW9N83koRd.jpg",
     title: "Bespoke Home Transformation",
     client: "Homeowner Testimonial",
     location: "Bangalore",

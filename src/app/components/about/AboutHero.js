@@ -29,7 +29,7 @@ export default function AboutHero() {
           <div className="about-hero-brown-block about-hero-brown-bottom"></div>
           <div className="about-hero-mask">
             <Image
-              src="/images/figma/about-hero-mask.png"
+              src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790014/hiliving/images/figma/about-hero-mask.png"
               alt="HiLiving Award-Winning Trophy"
               width={611}
               height={675}

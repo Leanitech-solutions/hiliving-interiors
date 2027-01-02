@@ -6,17 +6,17 @@ export default function FeaturedSpaces({ onOpenModal }) {
   const cards = [
     {
       title: "Kitchen",
-      img: "/images/figma/sections/featured-card-kitchen.png",
+      img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790031/hiliving/images/figma/sections/featured-card-kitchen.png",
       alt: "Kitchen interior design with modern glossy cabinetry and warm lighting",
     },
     {
       title: "Tv Unit",
-      img: "/images/figma/sections/featured-card-tv.png",
+      img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790031/hiliving/images/figma/sections/featured-card-tv.png",
       alt: "Minimalist modern TV entertainment unit with ambient wall lighting",
     },
     {
       title: "Bedroom",
-      img: "/images/figma/sections/featured-card-bedroom.png",
+      img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790031/hiliving/images/figma/sections/featured-card-bedroom.png",
       alt: "Luxury master bedroom with fluted wall panel and plush platform bed",
     },
   ];

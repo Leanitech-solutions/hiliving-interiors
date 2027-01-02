@@ -61,9 +61,9 @@ export const metadata = {
     "Lavelle Road Interior Design",
   ],
   icons: {
-    icon: "/images/figma/navbar-logo.png",
-    shortcut: "/images/figma/navbar-logo.png",
-    apple: "/images/figma/navbar-logo.png",
+    icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790020/hiliving/images/figma/navbar-logo.png",
+    shortcut: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790020/hiliving/images/figma/navbar-logo.png",
+    apple: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790020/hiliving/images/figma/navbar-logo.png",
   },
   openGraph: {
     title: "HiLiving Interiors | Crafted for Life",

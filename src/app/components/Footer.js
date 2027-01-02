@@ -13,7 +13,7 @@ export default function Footer() {
           <div className="figma-footer-col-1">
             <div className="figma-footer-logo-wrap">
               <Image
-                src="/images/figma/footer-logo-interiors.png"
+                src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790016/hiliving/images/figma/footer-logo-interiors.png"
                 alt="HiLiving Interiors"
                 width={719}
                 height={599}
@@ -46,7 +46,7 @@ export default function Footer() {
             <div className="figma-footer-subsidiaries">
               <div className="figma-footer-subsid-item figma-subsid-homes">
                 <Image
-                  src="/images/figma/footer-logo-homes.png"
+                  src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790016/hiliving/images/figma/footer-logo-homes.png"
                   alt="HiLiving Homes"
                   width={612}
                   height={550}
@@ -55,7 +55,7 @@ export default function Footer() {
               </div>
               <div className="figma-footer-subsid-item figma-subsid-estates">
                 <Image
-                  src="/images/figma/footer-logo-estates.png"
+                  src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790016/hiliving/images/figma/footer-logo-estates.png"
                   alt="HiLiving Estates"
                   width={1057}
                   height={493}
@@ -64,7 +64,7 @@ export default function Footer() {
               </div>
               <div className="figma-footer-subsid-item figma-subsid-constructions">
                 <Image
-                  src="/images/figma/footer-logo-constructions.png"
+                  src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790016/hiliving/images/figma/footer-logo-constructions.png"
                   alt="HiLiving Constructions"
                   width={833}
                   height={837}

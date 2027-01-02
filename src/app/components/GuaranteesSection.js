@@ -4,23 +4,23 @@ export default function GuaranteesSection() {
   const items = [
     {
       title: "On-Time Delivery",
-      icon: "/images/figma/guarantee-clock.png",
+      icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790017/hiliving/images/figma/guarantee-clock.png",
     },
     {
       title: "Quality Assurance",
-      icon: "/images/figma/guarantee-shield.png",
+      icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790018/hiliving/images/figma/guarantee-shield.png",
     },
     {
       title: "No Hidden Costs",
-      icon: "/images/figma/guarantee-wallet.png",
+      icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790018/hiliving/images/figma/guarantee-wallet.png",
     },
     {
       title: "Dedicated Support",
-      icon: "/images/figma/guarantee-handshake.png",
+      icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790017/hiliving/images/figma/guarantee-handshake.png",
     },
     {
       title: "Customized Designs",
-      icon: "/images/figma/guarantee-pen.png",
+      icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790017/hiliving/images/figma/guarantee-pen.png",
     },
   ];
 

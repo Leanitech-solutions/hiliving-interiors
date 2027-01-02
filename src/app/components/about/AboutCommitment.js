@@ -10,7 +10,7 @@ export default function AboutCommitment() {
         <div className="about-commitment-left">
           <div className="about-commitment-heart-circle">
             <Image
-              src="/images/figma/about-heart-icon.png"
+              src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790010/hiliving/images/figma/about-heart-icon.png"
               alt="Our Commitment"
               width={84}
               height={84}

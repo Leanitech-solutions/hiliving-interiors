@@ -5,7 +5,7 @@ export default function HeroSection({ onOpenModal }) {
     <section className="figma-hero" id="hero">
       {/* Exact Extracted Figma Background Image [Node 241:22] */}
       <Image
-        src="/images/figma/hero-bg.png"
+        src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790019/hiliving/images/figma/hero-bg.png"
         alt="Crafting Timeless Interiors"
         fill
         sizes="100vw"

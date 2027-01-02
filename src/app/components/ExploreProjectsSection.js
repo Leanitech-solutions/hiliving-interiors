@@ -10,7 +10,7 @@ export default function ExploreProjectsSection({ onOpenModal }) {
       title: "Urban Haven Residence",
       location: "Whitefield, Bangalore",
       href: "/projects/urban-haven",
-      img: "/images/figma/project/Urban Haven Residence.png",
+      img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790027/hiliving/images/figma/project/Urban_Haven_Residence.png",
       alt: "Urban Haven Residence luxury kitchen and dining interior in Whitefield Bangalore",
     },
     {
@@ -18,7 +18,7 @@ export default function ExploreProjectsSection({ onOpenModal }) {
       title: "Serenity Villa",
       location: "Sarjapur Road, Bangalore",
       href: "/projects/serenity-villa",
-      img: "/images/figma/project/Serenity Villa.png",
+      img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790026/hiliving/images/figma/project/Serenity_Villa.png",
       alt: "Serenity Villa modern living room interior on Sarjapur Road Bangalore",
     },
   ];

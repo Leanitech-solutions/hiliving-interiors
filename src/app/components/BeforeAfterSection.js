@@ -20,8 +20,8 @@ export default function BeforeAfterSection() {
 
         {/* Common Slide Animated Transition Component */}
         <BeforeAfterSlider
-          beforeImage="/images/figma/-FpmLvNHADXIVh5rUIo3xn8xc9E8GV9HMOdPKArdVWkgzD4LBVCk15pPQrMenQbccfVt8TMONcWyZiaGIlBNsMBJZKXGVFz3Z8OW_XbN7xt9Q_146S95c-ZNRHeTbbxHrnFnx8qDR78EU2WXjmDfu25tu_ci73qy-ywhYkvjNpPVnXpzujCmoFNecsEGZGRR.jpg"
-          afterImage="/images/figma/transformation-img.png"
+          beforeImage="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790008/hiliving/images/figma/-FpmLvNHADXIVh5rUIo3xn8xc9E8GV9HMOdPKArdVWkgzD4LBVCk15pPQrMenQbccfVt8TMONcWyZiaGIlBNsMBJZKXGVFz3Z8OW_XbN7xt9Q_146S95c-ZNRHeTbbxHrnFnx8qDR78EU2WXjmDfu25tu_ci73qy-ywhYkvjNpPVnXpzujCmoFNecsEGZGRR.jpg"
+          afterImage="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790035/hiliving/images/figma/transformation-img.png"
           beforeAlt="Before Raw Shell - Transforming Empty Spaces"
           afterAlt="After Handover - Timeless Living Interior"
           variant="homepage"

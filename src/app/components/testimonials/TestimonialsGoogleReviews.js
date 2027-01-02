@@ -82,7 +82,7 @@ export default function TestimonialsGoogleReviews({ reviews = [] }) {
               <div className="testimonials-google-rating-top">
                 <div className="testimonials-google-logo-wrap">
                   <Image
-                    src="/images/testimonials/google-rating-logo.png"
+                    src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790149/hiliving/images/testimonials/google-rating-logo.png"
                     alt="Google"
                     width={86}
                     height={86}
@@ -173,7 +173,7 @@ export default function TestimonialsGoogleReviews({ reviews = [] }) {
                       </div>
                       <div className="testimonials-google-icon-wrap">
                         <Image
-                          src="/images/testimonials/google-review-badge.png"
+                          src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790149/hiliving/images/testimonials/google-review-badge.png"
                           alt="Google"
                           width={26}
                           height={26}
@@ -315,7 +315,7 @@ export default function TestimonialsGoogleReviews({ reviews = [] }) {
 
               <div className="testimonials-modal-header-actions">
                 <Image
-                  src="/images/testimonials/google-review-badge.png"
+                  src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790149/hiliving/images/testimonials/google-review-badge.png"
                   alt="Google"
                   width={30}
                   height={30}

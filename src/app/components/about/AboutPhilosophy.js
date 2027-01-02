@@ -4,19 +4,19 @@ import Image from "next/image";
 
 const philosophyCards = [
   {
-    icon: "/images/figma/about-icon-thoughtful.png",
+    icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790011/hiliving/images/figma/about-icon-thoughtful.png",
     title: "Thoughtful Design",
     description:
       "Every space is designed around your lifestyle, ensuring comfort, functionality, and lasting appeal.",
   },
   {
-    icon: "/images/figma/about-icon-quality.png",
+    icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790011/hiliving/images/figma/about-icon-quality.png",
     title: "Timeless Quality",
     description:
       "Premium materials and expert craftsmanship create interiors that stand the test of time.",
   },
   {
-    icon: "/images/figma/about-icon-individuality.png",
+    icon: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790011/hiliving/images/figma/about-icon-individuality.png",
     title: "Individuality",
     description:
       "Every project is uniquely tailored to reflect your personality, preferences, and vision.",

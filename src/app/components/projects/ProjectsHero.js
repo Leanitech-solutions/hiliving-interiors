@@ -7,7 +7,7 @@ export default function ProjectsHero() {
     <section className="projects-hero" id="projects-hero">
       <div className="projects-hero-bg-wrap">
         <Image
-          src="/images/figma/projects-hero-bg.png"
+          src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790035/hiliving/images/figma/projects-hero-bg.png"
           alt="Hiliving Interiors Luxury Projects"
           fill
           priority

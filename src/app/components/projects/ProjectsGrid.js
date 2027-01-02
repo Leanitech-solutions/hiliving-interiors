@@ -10,7 +10,7 @@ const PROJECTS = [
     category: "Apartment",
     title: "Urban Haven Residence",
     location: "Whitefield, Bangalore",
-    img: "/images/figma/project/Urban Haven Residence.png",
+    img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790027/hiliving/images/figma/project/Urban_Haven_Residence.png",
     alt: "Urban Haven Residence contemporary luxury interior by Hiliving Interiors in Whitefield Bangalore",
   },
   {
@@ -18,7 +18,7 @@ const PROJECTS = [
     category: "Villa",
     title: "Serenity Villa",
     location: "Sarjapur Road, Bangalore",
-    img: "/images/figma/project/Serenity Villa.png",
+    img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790026/hiliving/images/figma/project/Serenity_Villa.png",
     alt: "Serenity Villa modern luxury villa living room on Sarjapur Road Bangalore",
   },
   {
@@ -26,7 +26,7 @@ const PROJECTS = [
     category: "Apartment",
     title: "Maple Heights Apartment",
     location: "Indiranagar, Bangalore",
-    img: "/images/figma/project/Maple Heights Apartment.png",
+    img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790027/hiliving/images/figma/project/Maple_Heights_Apartment.png",
     alt: "Maple Heights Apartment elegant living and pooja interior in Indiranagar Bangalore",
   },
   {
@@ -34,7 +34,7 @@ const PROJECTS = [
     category: "Full Home",
     title: "The Oak Residence",
     location: "Jayanagar, Bangalore",
-    img: "/images/figma/project/The Oak Residence.png",
+    img: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790026/hiliving/images/figma/project/The_Oak_Residence.png",
     alt: "The Oak Residence warm wooden textures and spacious living room in Jayanagar Bangalore",
   },
 ];

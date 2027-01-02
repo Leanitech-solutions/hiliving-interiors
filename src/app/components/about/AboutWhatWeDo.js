@@ -5,28 +5,28 @@ import Image from "next/image";
 const whatWeDoCards = [
   {
     num: "01",
-    image: "/images/figma/about-card-what-01.png",
+    image: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790008/hiliving/images/figma/about-card-what-01.png",
     title: "Modular Kitchen Design",
     desc: "Modern modular kitchens with smart storage and premium finishes.",
     badgePos: "left",
   },
   {
     num: "02",
-    image: "/images/figma/about-card-what-02.png",
+    image: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790010/hiliving/images/figma/about-card-what-02.png",
     title: "Bedroom Interior Design",
     desc: "Cozy and personalized interiors designed for comfort and relaxation.",
     badgePos: "left",
   },
   {
     num: "03",
-    image: "/images/figma/about-card-what-03.png",
+    image: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790010/hiliving/images/figma/about-card-what-03.png",
     title: "Dining Area & TV Unit",
     desc: "Custom dining spaces and TV units that elevate your home's aesthetics.",
     badgePos: "right",
   },
   {
     num: "04",
-    image: "/images/figma/about-card-what-04.png",
+    image: "https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790010/hiliving/images/figma/about-card-what-04.png",
     title: "Wardrobe & Storage",
     desc: "Smart storage solutions with customized wardrobes and cabinets.",
     badgePos: "right",

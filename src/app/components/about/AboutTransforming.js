@@ -12,7 +12,7 @@ export default function AboutTransforming() {
           <div className="about-transforming-brown about-transforming-brown-right"></div>
           <div className="about-transforming-img-mask">
             <Image
-              src="/images/figma/about-transforming.png"
+              src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790020/hiliving/images/figma/about-transforming.png"
               alt="Transforming Spaces Since 2010"
               width={605}
               height={584}

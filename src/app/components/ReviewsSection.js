@@ -64,7 +64,7 @@ export default function ReviewsSection() {
 
                 <div style={{ marginBottom: "16px" }}>
                   <Image
-                    src="/images/figma/rating-stars.png"
+                    src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790029/hiliving/images/figma/rating-stars.png"
                     alt="5 Stars Rating"
                     width={133}
                     height={24}
@@ -87,7 +87,7 @@ export default function ReviewsSection() {
           <div className="figma-google-box">
             <div style={{ display: "flex", alignItems: "center", gap: "16px", marginBottom: "16px" }}>
               <Image
-                src="/images/figma/google-rating-logo.png"
+                src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790017/hiliving/images/figma/google-rating-logo.png"
                 alt="Google Search"
                 width={64}
                 height={64}
@@ -109,7 +109,7 @@ export default function ReviewsSection() {
 
             <div style={{ marginBottom: "20px" }}>
               <Image
-                src="/images/figma/rating-stars.png"
+                src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790029/hiliving/images/figma/rating-stars.png"
                 alt="4.9 Stars Rating"
                 width={133}
                 height={24}

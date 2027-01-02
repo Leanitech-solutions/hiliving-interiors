@@ -199,7 +199,7 @@ export default function ContactHero() {
         <div className="contact-hero-right">
           <div className="contact-hero-img-wrap">
             <Image
-              src="/images/contact/0d99fd8443c5169b4cbedbf6afb1bed3df70a84b.jpg"
+              src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790010/hiliving/images/contact/0d99fd8443c5169b4cbedbf6afb1bed3df70a84b.jpg"
               alt="HiLiving Interior Consultation"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"

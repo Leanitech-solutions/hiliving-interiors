@@ -6,7 +6,7 @@ export default function CtaBanner({ onOpenModal }) {
   return (
     <section className="figma-dream-space-section" id="dream-space">
       <Image
-        src="/images/figma/dream-space-bg.png"
+        src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790019/hiliving/images/figma/dream-space-bg.png"
         alt="Ready To Design Your Dream Space"
         fill
         sizes="100vw"

@@ -89,7 +89,7 @@ export default function Navbar({ onOpenModal }) {
         <Link href="/" className="figma-brand" id="figma-nav-logo">
           <div className="figma-nav-logo-wrap">
             <Image
-              src="/images/figma/navbar-logo.png"
+              src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790020/hiliving/images/figma/navbar-logo.png"
               alt="HiLiving Interiors"
               width={140}
               height={70}
@@ -215,7 +215,7 @@ export default function Navbar({ onOpenModal }) {
             onClick={() => setMobileMenuOpen(false)}
           >
             <Image
-              src="/images/figma/navbar-logo.png"
+              src="https://res.cloudinary.com/g0vjdx0h/image/upload/v1798790020/hiliving/images/figma/navbar-logo.png"
               alt="HiLiving Interiors"
               width={832}
               height={684}
